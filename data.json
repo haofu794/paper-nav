@@ -1,0 +1,1330 @@
+{
+  "repo": "haofu794/daily-paper-wechat",
+  "pages_url": "https://haofu794.github.io/paper-nav/",
+  "updated_at": "2026-12-19 13:36",
+  "pool_date": "2026-12-19",
+  "published_ids": [
+    "2605.15195",
+    "2612.12517",
+    "2612.13005"
+  ],
+  "papers": [
+    {
+      "arxiv_id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDys",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin",
+        "Ksenia Lysikova",
+        "Nikita Vasiliev"
+      ],
+      "upvotes": 340,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (340 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.23279",
+      "pdf_url": "https://arxiv.org/pdf/2612.23279",
+      "rank": 1,
+      "cs_tag": "语音安全",
+      "wechat_title": "语音伪造检测新突破，准确率降至4%！",
+      "plain_hook": "这篇论文提出了一种名为AASIST4的语音伪造检测系统，它在多种语言和噪声环境下的表现都超越了以往的检测器。通过使用深度学习模型和大规模数据集，AASIST4在15个公共测试基准上达到了4.05%的错误率，远低于其他系统。想知道它是如何做到的吗？",
+      "highlight_metric": "错误率降至4.05%，比最佳检测器低四倍",
+      "is_top": true,
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "authors": [
+        "Haoyuan Chen",
+        "Shuo Liang",
+        "Hexin Wang",
+        "Yixing Ma",
+        "Zhongjie Lao",
+        "Hongzhan Lin"
+      ],
+      "upvotes": 73,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (73 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28817",
+      "pdf_url": "https://arxiv.org/pdf/2612.28817",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule revea",
+      "authors": [
+        "Yilong Xu",
+        "Zilin Wang",
+        "Hangyu Ran",
+        "Shuangjie Fan",
+        "Zhuang Yu",
+        "Minrui Xu"
+      ],
+      "upvotes": 47,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (47 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29132",
+      "pdf_url": "https://arxiv.org/pdf/2612.29132",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29005",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "abstract": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.",
+      "authors": [
+        "Junjie Chen",
+        "Yanbin Hao",
+        "Pengyu Liu",
+        "Meng Wang"
+      ],
+      "upvotes": 41,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (41 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29005",
+      "pdf_url": "https://arxiv.org/pdf/2612.29005",
+      "rank": 2,
+      "cs_tag": "计算机视觉",
+      "wechat_title": "前沿模型能否自主解决视觉难题？",
+      "plain_hook": "论文介绍了AutoCV-Bench，一个评估前沿模型在实际视觉问题上的表现的新基准。研究发现，这些模型在自主开发视觉系统时，整体表现超过了人类专家的指导。想知道这些模型是如何在复杂任务中超越人类的吗？",
+      "highlight_metric": "在46个视觉应用问题中，前沿模型的表现超越人类专家",
+      "is_top": true,
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+      "authors": [
+        "Hanoona Rasheed",
+        "Mohammed Irfan Kurpath",
+        "Mohamed Atef Abouelhadid",
+        "Ankan Deria",
+        "Diaa Addeen Abuhani",
+        "Mazen Hany"
+      ],
+      "upvotes": 39,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (39 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29408",
+      "pdf_url": "https://arxiv.org/pdf/2612.29408",
+      "rank": 3,
+      "cs_tag": "视频生成",
+      "wechat_title": "无需训练，文本生成立体视频新方法！",
+      "plain_hook": "StereoGraft提出了一种无需训练的立体视频生成方法，利用现有的文本到视频模型生成可控的立体视频。通过深度引导和分支采样，这种方法在生成过程中保持了视觉一致性，极大地提升了生成效果。想知道这一技术如何改变视频创作吗？",
+      "highlight_metric": "无需训练，直接从文本生成立体视频",
+      "is_top": true,
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed",
+      "authors": [
+        "Renxiong Wang",
+        "Jingxuan Fan",
+        "Xueying Ding",
+        "Harish Adsule",
+        "Summer Eunhyung Ann",
+        "Yiran Cheng"
+      ],
+      "upvotes": 37,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (37 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.25628",
+      "pdf_url": "https://arxiv.org/pdf/2612.25628",
+      "rank": 5,
+      "cs_tag": "实验室自动化",
+      "wechat_title": "AI实验室自我评估：能否独立完成实验？",
+      "plain_hook": "FEAL是一个新推出的评估框架，用于测试AI代理在实验室中独立执行实验的能力。它关注代理在选择测量、检测数据问题和安全停止方面的表现。想知道这些AI代理在实验室中能否安全可靠地工作吗？",
+      "highlight_metric": "首次评估AI代理的实验能力和安全性",
+      "is_top": true,
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.26210",
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "abstract": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them into a simplified executable 3D scene, and renders the scene from viewpoints that expose the queried spatial relationships to a vision-language model (VLM). Across GPT, Gemini, and Qwen backbones on ReVSI and MMSI-Video-Bench, SceneCompiler achieves higher accuracy than direct video QA at roughly one third of its end-to-end inference cost. It also matches or exceeds the accuracy of the strongest training-free methods evaluated, at a fraction of their cost.",
+      "authors": [
+        "Yiming Zhang",
+        "Yixiang Hu",
+        "Peijun Dong",
+        "Shaofeng Zhang",
+        "Yuan Liu",
+        "Hongjie Zhang"
+      ],
+      "upvotes": 19,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (19 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.26210",
+      "pdf_url": "https://arxiv.org/pdf/2612.26210",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29130",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "abstract": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch's own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator's weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method's applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it redu",
+      "authors": [
+        "Israel Ben David",
+        "Noam Issachar",
+        "Matan Levy",
+        "Dani Lischinski"
+      ],
+      "upvotes": 19,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (19 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29130",
+      "pdf_url": "https://arxiv.org/pdf/2612.29130",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.21677",
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "abstract": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts. Existing methods mainly exploit the inherited visual-language understanding ability of VLMs for object- or semantic-level generalization, but often struggle with action-related generalization, such as variations in robot initial states and camera views. We attribute this limitation to the representation gap between VLM pretraining and VLA requirements: VLMs learn object- and semantic-centric representations, while VLA tasks require action-aware representations that capture discriminative action-related information. To bridge this gap, we propose ActAlign, a method for learning action-aware representations without additional annotations. First, ActAlign leverages action embeddings as dense supervision to explicitly align VLM representations with action-aware structures through a decoder-based reconstruction objective. Second, it shares the action decoder between the alignment module and the diffusion action head, combining representation alignment and action generation within a unified action-aware latent space for better generation. Extensive exper",
+      "authors": [
+        "Yiyuan Yang",
+        "Guodong Long",
+        "Xiangpeng Yang",
+        "Dikai Liu",
+        "Qinghua Lu",
+        "Jing Jiang"
+      ],
+      "upvotes": 17,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (17 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.21677",
+      "pdf_url": "https://arxiv.org/pdf/2612.21677",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.25928",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "abstract": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Across 15 configurations (300 runs), the spread in mean scores is 34.61 points for eight agents on DeepSeek-V4.1-Flash-1017 (44.70-79.32) and 34.68 for eight models in Codar (57.09-91.76), using unrounded means. Of 160 runs in the model comparison, 120 score at least 70, but only 95 also meet the validation requirements for a strict pass. Across agents, reproducibility trails question framing by 46.9 percentage points on average, and figure legibility trails chart selection by 29.4 percentage points. Aggregate scores alone cannot establish whether an agent performed the required validation checks.",
+      "authors": [
+        "Zhangchi Feng",
+        "Yangyifei Luo",
+        "Zhuoxiao Yang",
+        "Yuen Zeng",
+        "Wenhao Fang",
+        "Peilin Li"
+      ],
+      "upvotes": 17,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (17 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.25928",
+      "pdf_url": "https://arxiv.org/pdf/2612.25928",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29360",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "abstract": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-context learning ability. Over 1.6K prune-and-repair runs on five language models, we find that this probe helps predict post-repair quality better than present-damage scores alone, and more so with demonstrations than without, as our view expects. The same runs show why the choice matters. At a fixed budget, the set of removed layers changes post-repair quality far more than the choice among published criteria, and no single position is safe on every backbone. At 25% removal our method has the best five-model average under both repair objectives, even ahead of a baseline that briefly fine-tunes every candidate, for a few percent of pipeline cost. We also extend the study to vision-language mo",
+      "authors": [
+        "Geewook Kim",
+        "Sangdoo Yun"
+      ],
+      "upvotes": 12,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (12 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29360",
+      "pdf_url": "https://arxiv.org/pdf/2612.29360",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli",
+        "Pinar Yanardag"
+      ],
+      "upvotes": 10,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (10 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29445",
+      "pdf_url": "https://arxiv.org/pdf/2612.29445",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accurac",
+      "authors": [
+        "Siqi Miao",
+        "Xuehan Xiong",
+        "Youbao Tang",
+        "Bo Wu",
+        "Pan Li",
+        "Ting Yu"
+      ],
+      "upvotes": 9,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (9 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28290",
+      "pdf_url": "https://arxiv.org/pdf/2612.28290",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28044",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "abstract": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose ageval, a composable and durable framework for evaluating long-running agents. For the coupling between control flow and execution backends, ageval separates task logic, harnesses, execution environments, and model configurations via programmable task scripts and declarative plugin slots, validates component contracts and locks configurations before execution, and isolates reference materials during solving. For the lack of synchronized persistence of interaction history and environment state, ageval pairs activity logs with file snapshots as runtime infrastructure supporting upper-layer interruption recovery, same-progress branching, and terminal-action replay, alongside an open-source Hub for tracing results and evidence. Experiments with seven frontier models across five benchmark categories show that model rankings and resource efficiency diverge markedly by task type, and archived tr",
+      "authors": [
+        "Junhao Zhuo",
+        "Yuchen Yan",
+        "Luhao Zhu",
+        "Xinyin Ma",
+        "Kaitao Song",
+        "Xudong Cai"
+      ],
+      "upvotes": 8,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (8 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28044",
+      "pdf_url": "https://arxiv.org/pdf/2612.28044",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "authors": [
+        "Boyang Deng",
+        "Carl Vondrick",
+        "Raja Giryes",
+        "Santhosh Kumar Ramakrishnan",
+        "Kevin Chen",
+        "Gordon Wetzstein"
+      ],
+      "upvotes": 7,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (7 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29393",
+      "pdf_url": "https://arxiv.org/pdf/2612.29393",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29446",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benc",
+      "authors": [
+        "Ritesh Thawkar",
+        "Sara Ghaboura",
+        "Omkar Thawakar",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Jorma Laaksonen"
+      ],
+      "upvotes": 6,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (6 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29446",
+      "pdf_url": "https://arxiv.org/pdf/2612.29446",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28528",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "abstract": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.",
+      "authors": [
+        "Jin Li",
+        "Yijun Shen",
+        "Mingxi Huang",
+        "Boyao Yang",
+        "Jingheng Ma",
+        "Zhiwei Yu"
+      ],
+      "upvotes": 5,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (5 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28528",
+      "pdf_url": "https://arxiv.org/pdf/2612.28528",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.17766",
+      "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+      "abstract": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all the actions of a chunk and carries it over to the following chunks. Windowed exploration confines perturbations to a short interval within each episode. We evaluate PACE-GRPO with both a world action model and a vision-language-action model. It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands. Ablations show contributions from each exploration component. Compared with prior RL methods, PACE-GRPO achieves larger gains over imitation learning baselines.",
+      "authors": [
+        "Zeeshan Khan",
+        "Javier Alejandro Lopetegui Gonzalez",
+        "Paul Pacaud",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "upvotes": 5,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (5 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.17766",
+      "pdf_url": "https://arxiv.org/pdf/2612.17766",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29437",
+      "title": "Joint Discrete Diffusion",
+      "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single sim100k-parameter head outperforms native decoding in half the steps (1.9times throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a 1.7times slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly 1.2ti",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "upvotes": 4,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (4 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29437",
+      "pdf_url": "https://arxiv.org/pdf/2612.29437",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29300",
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+      "abstract": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than removing it: reversed triggers still fire it, a few fresh poisons revive it, and a single extra token before the trigger reopens it, confirmed on a held-out 1B model. We also find an evaluation confound: when poisons are cut at a random character, as in common recipes, prompts that end mid-word fire suppressed backdoors far more often, and poisons that end on whole words mostly remove this gap. Spreading counter-evidence over document starts and boilerplate closes most hidden openings, at a cost to the plain trigger at 160M and 1B. In fine-tuned 7-8B models the same threshold scaling holds, and we found no context that reopens the suppressed backdoor.",
+      "authors": [
+        "Adilet Metinov"
+      ],
+      "upvotes": 4,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (4 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29300",
+      "pdf_url": "https://arxiv.org/pdf/2612.29300",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.27478",
+      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+      "abstract": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this inefficiency is more severe in practice, as a user may try several prompts and seeds but intend to keep only the most desirable image. Existing solutions either use larger image patches, which lose fine detail, or upsample a low-resolution sample in a separate stage, which changes the desired content or adds little detail. We observe that pixel space allows high-resolution generation to be decoupled across resolutions. Accordingly, we present PixelPrism, a unified denoising framework with two branches. Specifically, the coarse branch, a frozen pretrained pixel diffusion model, denoises the semantic structure at low resolution, and its sample is a generation preview. The following lightweight prism branch then adds the fine detail at high resolution, and closed-form timestep matching lets both branches denoise the same image in one sampling loop. With DeCo and PRX-Pixel as the coarse branch, PixelPrism samples 2.1times faster than DeCo at 1K and 7.3times faster than PRX-Pixel at 4K, while its output stays consistent with the preview.",
+      "authors": [
+        "Lehan Yang",
+        "Haitian Zheng",
+        "Zhifei Zhang",
+        "Daniel Lin",
+        "Yiwei Hu",
+        "Xin Lin"
+      ],
+      "upvotes": 4,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (4 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.27478",
+      "pdf_url": "https://arxiv.org/pdf/2612.27478",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28238",
+      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+      "abstract": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model at intermediate layers, where large teacher-student gaps persist under output-only distillation. We propose Depth-MOPD to realize a fusion of minds across depth: along student trajectories, it fuses specialists' intermediate predictions weighted by alignment with the student's needs and uses the resulting losses to dynamically select high-loss layers online. Across two model families and three scales in mathematics, coding, and instruction following, Depth-MOPD closes roughly 90% of the base-to-specialist gap, outperforms all output-only baselines (8.2-14.5 percentage points higher overall recovery than domain-routed MOPD), and surpasses the coding specialist on average at every scale. Dynamic layer selection further outperforms full-depth supervision with 39.7% less training compute. Analysis shows that intermediate layers sustain broader specialist fusion than final outputs, shifting from balanced early mixtures to domain-specific deeper ones.",
+      "authors": [
+        "Runyang You",
+        "Zhiyuan Liu",
+        "Juntao Cheng",
+        "Tiezheng Yu",
+        "Yongqi Li",
+        "Wenjie Li"
+      ],
+      "upvotes": 4,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (4 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28238",
+      "pdf_url": "https://arxiv.org/pdf/2612.28238",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated ",
+      "authors": [
+        "Shuhong Zheng",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Han Qi",
+        "Yulong Cao",
+        "Chaowei Xiao"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29367",
+      "pdf_url": "https://arxiv.org/pdf/2612.29367",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28814",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "abstract": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark distinguishes static descriptive faithfulness from dynamic temporal faithfulness, enabling fine-grained evaluation and diagnosis. Experiments show that representative faithfulness evaluators transfer poorly to this setting, particularly in detecting temporal errors. We therefore introduce Counterfactual Temporal Faithfulness (CTF), a new diagnostic evaluator for temporal faithfulness. CTF compares profiles generated from an original user history and its temporally reversed counterpart, grounding dynamic claims and measuring whether their behavioral ordering changes consistently under the intervention. Overall, FaithProfile-Bench provides a testbed for advancing the faithfulness of natural-lang",
+      "authors": [
+        "Xiao Chen",
+        "Xiangmeng Wang",
+        "Haitao Li",
+        "Changyi Ma",
+        "Hongzhi Yin",
+        "Qing Li"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28814",
+      "pdf_url": "https://arxiv.org/pdf/2612.28814",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.27545",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "abstract": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture combines sparse row attention with induced column attention to process wide and tall tables, an important real-world consideration.",
+      "authors": [
+        "Max Pagels"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.27545",
+      "pdf_url": "https://arxiv.org/pdf/2612.27545",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29327",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, wit",
+      "authors": [
+        "Sambal Shikhar",
+        "Lee Ming Xiang",
+        "Zhaksylyk Kabashev",
+        "Jean Lahoud",
+        "Sandesh Bharadwaj",
+        "Sunil Kumar Sahu"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29327",
+      "pdf_url": "https://arxiv.org/pdf/2612.29327",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28819",
+      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT's principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an \"ideal exit\" in the reasoning space, which harms the reasoning a",
+      "authors": [
+        "Ziwen Zhao",
+        "Haowei He",
+        "Shuangyong Song",
+        "Menglin Yang"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28819",
+      "pdf_url": "https://arxiv.org/pdf/2612.28819",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.27258",
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "abstract": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-based concept erasure provide such a condition, but rewriting often leaves the IP on attribute-based prompts, and erasure can degrade IP-unrelated outputs. Understudy instead modifies each prompt only as much as needed to avoid the IP. It audits each candidate image at an early generation step against a few reference images of the IP. It regenerates only the rejected candidates, first with a rewritten prompt and then with image anchors that specify an alternative appearance. Experiments with FLUX.1-dev show that Understudy achieves IP detection rates 2.5 to 5.5 times lower than the best baseline on saturated prompts, while preserving most of the request and IP-unrelated outputs. It also protects characters that no LLM or VLM can name, on which every baseline leaves the IP far more often. Cod",
+      "authors": [
+        "Akio Hayakawa",
+        "Masato Ishii",
+        "Takashi Shibuya",
+        "Yuki Mitsufuji"
+      ],
+      "upvotes": 3,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (3 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.27258",
+      "pdf_url": "https://arxiv.org/pdf/2612.27258",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack s",
+      "authors": [
+        "Mickel Liu",
+        "Arman Zharmagambetov",
+        "Liwei Jiang",
+        "Jacqueline He",
+        "Luke Zettlemoyer",
+        "Natasha Jaques"
+      ],
+      "upvotes": 2,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (2 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.23707",
+      "pdf_url": "https://arxiv.org/pdf/2612.23707",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.22924",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "abstract": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni",
+        "Christian Richardt",
+        "Samuel Rota Bulò"
+      ],
+      "upvotes": 2,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (2 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.22924",
+      "pdf_url": "https://arxiv.org/pdf/2612.22924",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "authors": [
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
+      ],
+      "upvotes": 2,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (2 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28106",
+      "pdf_url": "https://arxiv.org/pdf/2612.28106",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "abstract": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
+      "authors": [
+        "Yuqun Wu",
+        "Vikram Voleti",
+        "Mallikarjun Byrasandra Ramalinga Reddy",
+        "Henry Che",
+        "Wei Cao",
+        "Derek Hoiem"
+      ],
+      "upvotes": 2,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (2 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.28870",
+      "pdf_url": "https://arxiv.org/pdf/2612.28870",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.27739",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. Th",
+      "authors": [
+        "Davi Bastos Costa",
+        "James Evans",
+        "Chenhao Tan"
+      ],
+      "upvotes": 1,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (1 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.27739",
+      "pdf_url": "https://arxiv.org/pdf/2612.27739",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "upvotes": 1,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (1 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.29449",
+      "pdf_url": "https://arxiv.org/pdf/2612.29449",
+      "rank": 4,
+      "cs_tag": "世界模型",
+      "wechat_title": "未来预测如何改变世界模型？",
+      "plain_hook": "AMoMo是一种新型的世界运动模型，它利用未来信息来预测接触和3D运动。这种方法通过聚合未来的注意力来提高预测精度，显著降低了位移误差。想知道这种创新如何提升模型的表现吗？",
+      "highlight_metric": "平均位移误差降低至13.8厘米",
+      "is_top": true,
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.23820",
+      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+      "abstract": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augmentation (RotTTA), which extends this tolerance to arbitrary headings: we define multiple candidate headings, rotate the satellite crop to each of them, keep the least uncertain match, and calibrate the rejection threshold in a data-driven manner. For failure detection, the same uncertainty rejects unreliable matches, and a χ^2 test against a Kalman filter's prediction removes the remaining outliers. In replays of nine recorded flights with two different thermal cameras, during the day and at night, accepted matches have a mean error of 5.7-27.4m. When heading errors up to pm180^circ and odometry drift up to 3% are injected on four of them, and each estimate determines where the next match searches, the system localizes reliably without losing track. Under these challenging conditions, it achieves a 51--93% lower mean error than the state-of-the-art solution at pm180^circ.",
+      "authors": [
+        "Jiuhong Xiao",
+        "Ning Zhang",
+        "Adrian Bojko",
+        "Giuseppe Loianno"
+      ],
+      "upvotes": 1,
+      "category": "CS 社区热榜",
+      "source": "HuggingFace 热榜 (1 赞)",
+      "abs_url": "https://arxiv.org/abs/2612.23820",
+      "pdf_url": "https://arxiv.org/pdf/2612.23820",
+      "is_top": false,
+      "cs_tag": "CS 社区热榜",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29450",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc dimensionality reduction techniques in text embedding models.",
+      "authors": [
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide",
+        "Juri Opitz"
+      ],
+      "upvotes": 0,
+      "category": "cs.CL",
+      "source": "arXiv 最新 (cs.CL)",
+      "abs_url": "https://arxiv.org/abs/2612.29450",
+      "pdf_url": "https://arxiv.org/pdf/2612.29450",
+      "is_top": false,
+      "cs_tag": "大模型与自然语言",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29448",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior perf",
+      "authors": [
+        "Connor Dunlop",
+        "Pinar Yanardag"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29448",
+      "pdf_url": "https://arxiv.org/pdf/2612.29448",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29447",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its co",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29447",
+      "pdf_url": "https://arxiv.org/pdf/2612.29447",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29444",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays cl",
+      "authors": [
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29444",
+      "pdf_url": "https://arxiv.org/pdf/2612.29444",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29443",
+      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+      "abstract": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
+      "authors": [
+        "Jameel Hassan",
+        "Vishal M. Patel"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29443",
+      "pdf_url": "https://arxiv.org/pdf/2612.29443",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29442",
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "abstract": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two tasks separate replication from imagination. Video-to-code (V2C) provides a front-camera video, while image-and-text-to-code (IT2C) provides the first frame, a detailed description, and the future ego trajectory. Each agent builds its scene from scratch and is scored by time-windowed fidelity rubrics, bird's-eye-view plausibility rubrics, and reference measures of geometry, appearance, and V2C ego trajectory. Across 15 frontier agents, fidelity rubric pass rates peak at 59.4% in V2C and 71.0% in IT2C, and plausibility at 40.0% and 53.7%. Metric 3D understanding and whole-scene consistency emerge as key bottlenecks for current foundation models. Closed-loop policy tests and fine-tuning further show that edited scenes can serve as controllable testbeds and targeted training data for driving policies. We hope DriveMirror will foster coding agents capable of rebuilding the physical world as",
+      "authors": [
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zhibo Yang",
+        "Zhaohai Li",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29442",
+      "pdf_url": "https://arxiv.org/pdf/2612.29442",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical p",
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29441",
+      "pdf_url": "https://arxiv.org/pdf/2612.29441",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29435",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "abstract": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.",
+      "authors": [
+        "Zehao Chen",
+        "Guojun Liu"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29435",
+      "pdf_url": "https://arxiv.org/pdf/2612.29435",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29429",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \\emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver's own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, ",
+      "authors": [
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
+      ],
+      "upvotes": 0,
+      "category": "cs.RO",
+      "source": "arXiv 最新 (cs.RO)",
+      "abs_url": "https://arxiv.org/abs/2612.29429",
+      "pdf_url": "https://arxiv.org/pdf/2612.29429",
+      "is_top": false,
+      "cs_tag": "机器人与具身智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29424",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "abstract": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon c",
+      "authors": [
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
+        "Deyao Hong",
+        "Yong Yan",
+        "Kaicheng Yang"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29424",
+      "pdf_url": "https://arxiv.org/pdf/2612.29424",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29421",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
+      "authors": [
+        "Tommaso Galliena",
+        "Austin T. Wang",
+        "Angel X. Chang"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29421",
+      "pdf_url": "https://arxiv.org/pdf/2612.29421",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29418",
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "abstract": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29418",
+      "pdf_url": "https://arxiv.org/pdf/2612.29418",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29416",
+      "title": "Executable annotations of SAE features",
+      "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pi",
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "upvotes": 0,
+      "category": "cs.LG",
+      "source": "arXiv 最新 (cs.LG)",
+      "abs_url": "https://arxiv.org/abs/2612.29416",
+      "pdf_url": "https://arxiv.org/pdf/2612.29416",
+      "is_top": false,
+      "cs_tag": "机器学习",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29415",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+      "authors": [
+        "Jungwon Choi",
+        "Saehoon Kim",
+        "Byungseok Roh",
+        "Juho Lee"
+      ],
+      "upvotes": 0,
+      "category": "cs.CL",
+      "source": "arXiv 最新 (cs.CL)",
+      "abs_url": "https://arxiv.org/abs/2612.29415",
+      "pdf_url": "https://arxiv.org/pdf/2612.29415",
+      "is_top": false,
+      "cs_tag": "大模型与自然语言",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29413",
+      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+      "abstract": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact, socially expressive motion space without jointly synthesizing every person's full-body motion. We introduce CrowdDirector, a hierarchical generative framework that separates global social coordination from local body motion. In the first stage, SocialDiT, a social diffusion transformer, alternates temporal and social attention to jointly generate compact root, head, and wrist trajectories for all people, capturing spatial relationships and coarse body activities. It supports individual and scene descriptions for semantic guidance, and incorporates relational commands specifying proximity, gaze, and relative orientation into social attention for explicit group control. To bridge global coordination and local motion synthesis, we extract contextual social latents from SocialDiT that complement the explicit trajectories. Together, these trajectories and latents guide BodyDiT, a shared motion prior that generates expressive full-body motion independently for each person. Experiments on Embody3D demonstrate that CrowdDirector achieves ",
+      "authors": [
+        "Yiming Huang",
+        "Wojciech Zielonka",
+        "Siwei Zhang",
+        "Alexander Richard",
+        "Michael Zollhöfer",
+        "Lingjie Liu"
+      ],
+      "upvotes": 0,
+      "category": "cs.CV",
+      "source": "arXiv 最新 (cs.CV)",
+      "abs_url": "https://arxiv.org/abs/2612.29413",
+      "pdf_url": "https://arxiv.org/pdf/2612.29413",
+      "is_top": false,
+      "cs_tag": "计算机视觉与3D",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29411",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "Rohan Tan Bhowmik",
+        "Joey Hejna",
+        "Dorsa Sadigh"
+      ],
+      "upvotes": 0,
+      "category": "cs.RO",
+      "source": "arXiv 最新 (cs.RO)",
+      "abs_url": "https://arxiv.org/abs/2612.29411",
+      "pdf_url": "https://arxiv.org/pdf/2612.29411",
+      "is_top": false,
+      "cs_tag": "机器人与具身智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29410",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "abstract": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favor of NLI-based models and large fine-tuned models. The larger fine-tuned models tend to perform best on current special-purpose benchmarks such as AttributionBench despite struggling with OOD data. Still, exactly why human judgments of faithfulness should align better with LLM evaluators than those based on lexical entailment has never been fully explained. We address the problem with current entailment models by introducing bidirectionality and codifying that idea into a new evaluation modeling approach. We show that this approach is both lightweight and extensible yet competitive with SOTA LLM-based methods, avoiding the pitfalls of both standard NLI and word-overlap approaches. We further show that our model architecture is motivated by a deeper understanding of the gap between lexical distance and faithful claim attribution, exposing the conceptual mechanism behind attribution qualit",
+      "authors": [
+        "Arnav Mantro",
+        "Leslie Barrett"
+      ],
+      "upvotes": 0,
+      "category": "cs.CL",
+      "source": "arXiv 最新 (cs.CL)",
+      "abs_url": "https://arxiv.org/abs/2612.29410",
+      "pdf_url": "https://arxiv.org/pdf/2612.29410",
+      "is_top": false,
+      "cs_tag": "大模型与自然语言",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29405",
+      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+      "abstract": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We study its algorithmic aspects and reduce it to d-separation statements. This yields linear-time algorithms for testing a given set, for finding an adjustment set, and for finding a minimal adjustment set, all under constraints $\\bI \\subseteq \\bZ \\subseteq \\bR$, an $O(n(n+m))$ algorithm for finding an adjustment set of minimum size, and algorithms enumerating all adjustment sets and all minimal adjustment sets with delay $O(n(n+m))$. In contrast to Pearl's criterion, the generalized criterion is therefore not only more widely applicable, but also algorithmically simpler. We extend the criterion and all algorithms to CPDAGs, with the same running times, and to MAGs and PAGs, after a preprocessing step that takes time $O(k(n+m))$ for $k$ children of the treatments. Combined with a recent complete criterion of Freni, Henckel and Weichwald, our results show that the minimal generalized front-door sets are exactly the minimal sets for which the front-door formula identifies the causal effect, ",
+      "authors": [
+        "Benito van der Zander",
+        "Esfandiar Mohammadi",
+        "Maciej Liśkiewicz"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29405",
+      "pdf_url": "https://arxiv.org/pdf/2612.29405",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29403",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "abstract": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On our held-out set under absorbing labels, 93.84% of the pairs compare steps from different corpora, and a scorer that reads no text and knows only the corpus, fit on a separate split, reaches pooled AUROC 0.9228, against 0.9151 for a fine-tuned 31B verifier. Imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as 0.3124. We propose A[hazard], a family of first-error metrics whose headline form keeps each solution only up to its first error and compares that error only with correct steps from the same corpus, at the same position, in solutions of the same length. Any scorer built from corpus, position and length then scores exactly 0.5, while two trained verifiers keep 0.7723 and 0.7304. In a pre-specified best-of-8 test, graded only by final answers, 19 pairs of scorers differ clearly in how often they pick a correct solution. The headli",
+      "authors": [
+        "Subrata Ashe",
+        "Thomas Rochman",
+        "Naren Nallapareddy",
+        "Adhithya Ravichandran"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29403",
+      "pdf_url": "https://arxiv.org/pdf/2612.29403",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29399",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "abstract": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length and style. The ratio of the accuracy drop to the control's accuracy above chance has reference points at 0 and 1 and needs no baseline. Replay validity requires this replay to reproduce the model's answer. Intervention validity requires the perturbation to lower an evaluator's answer recovery. Both criteria apply to any teacher-forced intervention. Across 15 models and 9 benchmarks at a 128-token answer budget, 30/135 pairs fail replay validity and 26 more fail intervention validity. At a 4,096-token budget, we decode 22 of the failing pairs a second time. All 22 pass replay validity. So the criterion detected an answer budget that was too small. Under the small budget, the truncation baseline is negative on 6 of the failing pairs. On the pairs that fail intervention validity, the perturbati",
+      "authors": [
+        "Soroosh Tayebi Arasteh",
+        "Andreas Maier",
+        "Daniel Truhn"
+      ],
+      "upvotes": 0,
+      "category": "cs.CL",
+      "source": "arXiv 最新 (cs.CL)",
+      "abs_url": "https://arxiv.org/abs/2612.29399",
+      "pdf_url": "https://arxiv.org/pdf/2612.29399",
+      "is_top": false,
+      "cs_tag": "大模型与自然语言",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29398",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final ",
+      "authors": [
+        "Matthew Gombolay"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29398",
+      "pdf_url": "https://arxiv.org/pdf/2612.29398",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29397",
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "abstract": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\\times$ and $2.90\\times$, respectively, over a verl 0.9.1 baseline.",
+      "authors": [
+        "Fanzhe Yan",
+        "An Wang",
+        "Hankun Dai",
+        "Ming Hu",
+        "Jiaqi Yu",
+        "Xuanyu Zheng"
+      ],
+      "upvotes": 0,
+      "category": "cs.LG",
+      "source": "arXiv 最新 (cs.LG)",
+      "abs_url": "https://arxiv.org/abs/2612.29397",
+      "pdf_url": "https://arxiv.org/pdf/2612.29397",
+      "is_top": false,
+      "cs_tag": "机器学习",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29395",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "abstract": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. We model the system, its user, and its environment as a structural causal model and define loyalty and care as properties of interventional distributions on the model. Our analysis shows what a verifier must know to identify these properties. We show that observations of the deployed system are not enough, even with unlimited data, and that a user's own observations are insufficient. When there is a lack of overlap in realized variables under alternate deployments, additional knowledge about harness or world mechanisms is needed for verification. We illustrate the results with a chatbot that fails a user in crisis and a harness that inserts advertising into an otherwise loyal model's recommendations.",
+      "authors": [
+        "Sebastian Benthall"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29395",
+      "pdf_url": "https://arxiv.org/pdf/2612.29395",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29391",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of fr",
+      "authors": [
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
+      ],
+      "upvotes": 0,
+      "category": "cs.AI",
+      "source": "arXiv 最新 (cs.AI)",
+      "abs_url": "https://arxiv.org/abs/2612.29391",
+      "pdf_url": "https://arxiv.org/pdf/2612.29391",
+      "is_top": false,
+      "cs_tag": "人工智能",
+      "published": false
+    },
+    {
+      "arxiv_id": "2612.29390",
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "abstract": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least $20.8$-$35.4\\times$ where reached and uncached prefill tokens by $9.5$-$25.9\\times$. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits cease and queues grow linearly. Fine post-surge cuts on SGLang localize the received-load recovery boundary to $1.0055\\times$ the all-miss rate ($[0.9709, 1.0371]$), matching $1.019$ from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30/30 runs) or shedding, and a mid-overload pausing cap restored hits across A100, A40, and 4/4 TP4 32B runs, while shedding and parking yielded higher on-time goodput. Under p",
+      "authors": [
+        "Akshat Valse",
+        "Mahdi Samani",
+        "Ali Jannesari"
+      ],
+      "upvotes": 0,
+      "category": "cs.LG",
+      "source": "arXiv 最新 (cs.LG)",
+      "abs_url": "https://arxiv.org/abs/2612.29390",
+      "pdf_url": "https://arxiv.org/pdf/2612.29390",
+      "is_top": false,
+      "cs_tag": "机器学习",
+      "published": false
+    }
+  ],
+  "articles": [
+    {
+      "slug": "2026-12-09_2612_13005",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.13005",
+      "title": "少量航拍也能补全整城三维网格，比老办法更快更稳",
+      "alt_titles": [
+        "14倍更稀航拍，照样生成完整可贴图城市网格一键出图",
+        "四张图起步，也能补完被高楼遮住的整城三维网格模型"
+      ],
+      "digest": "KAIST与NAVER 团队 MetroMesh：稀疏航拍补全整城网格更快",
+      "orig_url": "https://arxiv.org/abs/2612.13005",
+      "body_md": "## 先别谈技术，先看痛点\n你有过这种抓狂吗：无人机只在城区上空飞了几圈，留下一把稀稀拉拉的俯拍照。想还原一座像样的三维城市，传统方法非得喂上成千上万张，调参一下午，最后楼顶糊、立面塌，桥下全是洞。\n\n更糟的是，这些老办法对每个城市都得从头算一遍。大场景一开跑，风扇狂转，几小时起跳。高楼一遮，后面街区就“失忆”。电脑喘着粗气，还没给你个像样的结果。\n\n## 今天的主角：MetroMesh 怎么把难题掰直\n这回换个活法：不再逐砖逐瓦抠细节，而是先让模型“懂城市”，再去把看不见的地方补齐。它叫 MetroMesh，说白了就是给模型装了一颗会生长的“城市脑袋”（先验=没看到也能按常识猜八九不离十），专吃稀疏航拍，直接长出能贴图的整城网格。\n\n整套流程就三步，像搭乐高：\n- 先用体素（voxel=小方块拼起来的三维格子）判断哪儿“有东西”；\n- 再在这些方块里长出网格（mesh=真正的表皮）；\n- 最后给表面上色贴纹理。\n\n三招定乾坤：\n- 几何锚定的“掩码补全”（Masked Voxel Completion=训练时随机遮住一部分体素，让模型靠上下文把它们补回来）；\n- 几何+语义双条件（Geo-Semantic Conditioning=用深度反投的点云当几何“硬证据”，再把多视角图像特征当语义“参考意见”）；\n- 固定米制小方块（每块 100 米见方，像拼城市乐高），保证尺度对齐、块与块能不露缝。\n\n![原论文图 1](media/articles/2026-12-09_2612_13005/images/fig_3.png)\n\n*原论文图 1 · PDF 第 1 页*\n> 💡 一眼看懂上面这张图：左边是几张稀疏航拍，右侧大图是最终整城网格；右上三条小图，“Chamfer 距离↓”越低越准，“PSNR↑”越高越像，“时间↓”越省时。注意横轴是每平方公里的图片数量：在只有 1324 张/km²（比常见基准稀 14 倍）的密度下，MetroMesh 没塌、没飘，反而稳稳出城。\n\n## 这套补全术，怎么落地到工程里\n先把城市切成一个个固定大小的三维小方块（100m×100m×100m）。每一块里，MetroMesh 干三件事：\n1) 把航拍图的深度（metric depth=带米制的深度值）反投成点云，体素化成占据格（告诉模型“这儿大概率有表面”）；\n2) 把每个体素位置投回到多张图里，聚合图像特征（像给每个小方块贴一张“多视角备忘贴”）；\n3) 开始“遮住—复原”的训练，让模型练就“看缺角也能补完整”的本事，高楼挡住也不心慌。\n\n![原论文图 2](media/articles/2026-12-09_2612_13005/images/fig_1.png)\n\n*原论文图 2 · PDF 第 4 页*\n> 💡 一眼看懂上面这张图：左下黑白块是由深度反投得到的“几何条件”，和带噪声的体素潜变量合在一起，先喂给编码器，但只让它看未被掩码的那部分；被遮住的格子位置塞进可学习的“遮罩占位符”。右侧解码器一边吃编码器输出，一边通过“几何锚定捷径”（给每层拉一条直达线）直接接入原始几何信息和噪声，上下文和现场证据两头不丢，最后把被遮住的块也补出来。\n\n推理时不再遮挡，整套流程走全量：\n\n![原论文图 4](media/articles/2026-12-09_2612_13005/images/fig_2.png)\n\n*原论文图 4 · PDF 第 6 页*\n> 💡 一眼看懂上面这张图：推理阶段不做遮挡，编码器看全体素，解码器仍保留“几何锚定捷径”，保证每层都有局部几何和噪声的直连信息，稳住细节。\n\n块与块之间怎么不裂缝？上“联合去噪”这道工（像邻块同步出手、边界处每一步都对齐平均），先把体素占据对齐，再把网格与纹理统一。最后可选“贴图烘焙”（给每个三角面挑一张最靠谱的输入图来上色，邻面还要配色一致），再用相机微调与可移动对象过滤（SAM3 检测到会移动的东西就别用来贴图）把脏点抹干净。\n\n## 模型里那些陌生词，用大白话打个光\n- 体素（voxel）：三维被切成小方块的拼图格，好处是“有/无”说话干脆。\n- 掩码补全（masked completion）：训练时故意遮一块，让模型学会脑补缺失处。\n- 令牌（token）：把体素或激活体素当作可学习的小颗粒，每个颗粒有自己的向量身份。\n- 几何锚定捷径（geometry-anchored shortcut）：给解码器每层加旁路，把原始噪声和几何条件直连进来，既看全局也不忘脚下这块砖。\n- 语义条件（semantic conditioning）：把多视角特征聚到三维格点上，像给每个格子一份“多相机投票”的语义提醒。\n\n## 训练集、算力和可复制性\n- 数据：真城市场景来自韩国大规模航拍，配的是用更密图像+人工清理过的三维网格；再叠两套公用城市数据做合成渲染，确保图—网格“严丝合缝”。纹理模型训练还用到了多层级图像特征（细节更能留住）。\n- 训练：体素阶段完整微调 45k 步，其余两阶段用 LoRA（低秩适配=轻量化微调）分别 35k/45k 步；8×H100，批量 64。块内分辨率 Nocc=64、潜格 Nlat=16。\n- 推理：有个“快”版 MetroMesh-Fast，把采样步数蒸馏到 3 步；城市被自动切成互相重叠 6.25m 的块，同步去噪并在重叠区做平均。\n\n## 真打擂台：极稀视角下的几何与外观\n先看极稀场景，每个块只给 4 张图（N=4）。\n\n![原论文表 1](media/articles/2026-12-09_2612_13005/images/fig_4.png)\n\n*原论文表 1 · PDF 第 8 页*\n> 💡 一眼看懂上面这张表：三城对比里，MetroMesh 与 MetroMesh-Fast 的几何指标（Chamfer 距离↓、HD95↓）全面领先，连跨域城市（Guizhou，分布外）也稳。注意最右的 Time：Fast 版常常比 2DGS 快一倍以上。\n\n外观这边：\n\n![原论文表 2](media/articles/2026-12-09_2612_13005/images/fig_5.png)\n\n*原论文表 2 · PDF 第 8 页*\n> 💡 一眼看懂上面这张表：Bexco 城市上，MetroMesh 系列在 PSNR、SSIM、LPIPS、KID、DINO 五项里整体拔尖；跨域城市上，CityGaussianV2 的“像素级相似”三项更高，但 MetroMesh-Fast + 贴图后处理在 KID、DINO 上更像“真图分布”，而且只花了十分之一的时间。\n\n消融实验把底牌摊开：\n\n![原论文表 3](media/articles/2026-12-09_2612_13005/images/fig_6.png)\n\n*原论文表 3 · PDF 第 9 页*\n> 💡 一眼看懂上面这张表：去掉语义条件，几何和外观一起崩；去掉“掩码补全”，未观测区的几何误差立刻抬头；几何条件能压住大偏差，但若深度本身有误差，个别“已观测面”会被轻微带偏。\n\n## 为什么它能补出“被高楼挡住的那一墙”\n说白了，就是把“会不会补歪”和“能不能补全”分开治：\n- 掩码补全强迫模型学“上下文逻辑”：哪怕整片都被遮住，也要从周边楼体、道路网推断大体结构；\n- 几何锚定捷径层层塞回“现场证据”：深度反投出来的点云占据、以及每个体素位置自带的噪声信号，避免越补越飘；\n- 固定米制块让尺度千城一面：你在这座城学到的“十米宽的连廊”，换一座城还是十米，不会忽大忽小，块与块还能无缝拼起来。\n\n## 结果到底有多硬\n- 极稀视角（N=4）：三个城市里，MetroMesh/MetroMesh-Fast 的 Chamfer 距离普遍最低；跨域城市上，Fast 版 CD=1.05m、HD95=2.9m，同时用时 19.6 分钟，2DGS 要 37.6 分钟。\n- 稀疏提到 N=16：误差继续下降；有的“像素对像素”指标上，经典高斯派在跨域 PSNR/SSIM 更高，但代价是数百分钟的优化，MetroMesh-Fast + 贴图后处理在分布相似度（KID、DINO）更像真图，还快一个数量级。\n\n## 给要上手的同学：落地清单\n- 摄影侧：有航拍图、机内参和位姿；深度用 Depth Anything 3（单目度量深度=能给出米制估计）。\n- 前处理：城市切成 100m 立方块；每块选 4～16 张“最能看到它”的视角；反投点云进体素占据。\n- 推理：先体素占据，再网格，再纹理；邻块联合去噪，重叠处逐步平均；可选相机微调 + 贴图烘焙去重影。\n- 追求时效：直接选 MetroMesh-Fast；真卡在贴图耗时上，就优先开相机微调与“移动物体过滤”，常常值回票价。\n\n## 内行看门道：论文没在摘要里明说的隐藏真相与局限\n- 真相一：赢面关键不是“更大模型”，而是“补全这刀捅对了”。看消融，未观测区去掉掩码补全或去掉几何锚定捷径，CD 从 1.791m 提到 1.928m/1.873m。也就是说，最难的背立面、室外连廊，真是靠这套“遮住—复原+几何直连”扛住的。\n- 真相二：几何条件靠“深度”，能立功也会背锅。它把大偏差压下去、未观测区更稳，但若深度估计本身偏了，个别已观测面会被轻微拉歪。作者在附录专门测过：用更准的深度时，这种退步消失，收益更稳。工程上很简单——位姿和深度要尽量打准。\n- 真相三：快不完全是“采样步变少”。作者把三阶段都蒸馏到 3 步，整体提速到 1.2～2.0×；可瓶颈在后处理：解码、重建拓扑、导出网格几乎吃掉一半时间。所以要再快，优先盯重建与导出的工程链路。\n- 软肋与边界：\n  - 全被遮的内院、立面，存在多解，纹理细节在不同采样间会变；\n  - 强依赖相机位姿与度量深度，二者错了会整块平移；\n  - 城市外观最佳分布指标要上去，往往要配贴图后处理，单看生成纹理会吃点亏。\n\n## 适用场景与避坑建议\n- 适用：低成本测绘、数字孪生冷启动、灾害快速评估等“图很少还得全”的场景。\n- 训练资源不富裕？直接用作者的三阶段微调策略：体素全参，网格/纹理 LoRA；或只收敛体素与网格，纹理交给贴图烘焙兜底。\n- 采集侧务实三点：\n  - 位姿先用航测空三稳住；\n  - 深度尽量选度量型（可做比例对齐），光照多样些；\n  - 每块至少给 4 张角度差大的图，16 张更稳，特别是高层密集区。\n\n## 小结一句话\n很多人以为它是靠“堆图堆卡”，翻开消融一看，压根不是这么回事——最狠的一招，是把“看不到的那一面”当成必修课，让模型在米制世界里学会补全与对齐。\n\n## References | 参考资料与原文指路\n- 原题：MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion\n- 作者与机构：Minkyung Kwon, Youngjin Shin, Jooho Son, Sangoh Kim, Seungryong Kim（KAIST AI），Jin-Hwa Kim（NAVER AI Lab, SNU AIIS）\n- 发表：arXiv，2026\n- 链接：https://arxiv.org/abs/2612.13005\n\n> 💡 温馨提示：点击文末左下角 「阅读原文」 即可一键直达原论文页面。",
+      "raw_mdnice_md": "## 先别谈技术，先看痛点\n你有过这种抓狂吗：无人机只在城区上空飞了几圈，留下一把稀稀拉拉的俯拍照。想还原一座像样的三维城市，传统方法非得喂上成千上万张，调参一下午，最后楼顶糊、立面塌，桥下全是洞。\n\n更糟的是，这些老办法对每个城市都得从头算一遍。大场景一开跑，风扇狂转，几小时起跳。高楼一遮，后面街区就“失忆”。电脑喘着粗气，还没给你个像样的结果。\n\n## 今天的主角：MetroMesh 怎么把难题掰直\n这回换个活法：不再逐砖逐瓦抠细节，而是先让模型“懂城市”，再去把看不见的地方补齐。它叫 MetroMesh，说白了就是给模型装了一颗会生长的“城市脑袋”（先验=没看到也能按常识猜八九不离十），专吃稀疏航拍，直接长出能贴图的整城网格。\n\n整套流程就三步，像搭乐高：\n- 先用体素（voxel=小方块拼起来的三维格子）判断哪儿“有东西”；\n- 再在这些方块里长出网格（mesh=真正的表皮）；\n- 最后给表面上色贴纹理。\n\n三招定乾坤：\n- 几何锚定的“掩码补全”（Masked Voxel Completion=训练时随机遮住一部分体素，让模型靠上下文把它们补回来）；\n- 几何+语义双条件（Geo-Semantic Conditioning=用深度反投的点云当几何“硬证据”，再把多视角图像特征当语义“参考意见”）；\n- 固定米制小方块（每块 100 米见方，像拼城市乐高），保证尺度对齐、块与块能不露缝。\n\n![原论文图 1](./images/fig_3.png)\n\n*原论文图 1 · PDF 第 1 页*\n> 💡 一眼看懂上面这张图：左边是几张稀疏航拍，右侧大图是最终整城网格；右上三条小图，“Chamfer 距离↓”越低越准，“PSNR↑”越高越像，“时间↓”越省时。注意横轴是每平方公里的图片数量：在只有 1324 张/km²（比常见基准稀 14 倍）的密度下，MetroMesh 没塌、没飘，反而稳稳出城。\n\n## 这套补全术，怎么落地到工程里\n先把城市切成一个个固定大小的三维小方块（100m×100m×100m）。每一块里，MetroMesh 干三件事：\n1) 把航拍图的深度（metric depth=带米制的深度值）反投成点云，体素化成占据格（告诉模型“这儿大概率有表面”）；\n2) 把每个体素位置投回到多张图里，聚合图像特征（像给每个小方块贴一张“多视角备忘贴”）；\n3) 开始“遮住—复原”的训练，让模型练就“看缺角也能补完整”的本事，高楼挡住也不心慌。\n\n![原论文图 2](./images/fig_1.png)\n\n*原论文图 2 · PDF 第 4 页*\n> 💡 一眼看懂上面这张图：左下黑白块是由深度反投得到的“几何条件”，和带噪声的体素潜变量合在一起，先喂给编码器，但只让它看未被掩码的那部分；被遮住的格子位置塞进可学习的“遮罩占位符”。右侧解码器一边吃编码器输出，一边通过“几何锚定捷径”（给每层拉一条直达线）直接接入原始几何信息和噪声，上下文和现场证据两头不丢，最后把被遮住的块也补出来。\n\n推理时不再遮挡，整套流程走全量：\n\n![原论文图 4](./images/fig_2.png)\n\n*原论文图 4 · PDF 第 6 页*\n> 💡 一眼看懂上面这张图：推理阶段不做遮挡，编码器看全体素，解码器仍保留“几何锚定捷径”，保证每层都有局部几何和噪声的直连信息，稳住细节。\n\n块与块之间怎么不裂缝？上“联合去噪”这道工（像邻块同步出手、边界处每一步都对齐平均），先把体素占据对齐，再把网格与纹理统一。最后可选“贴图烘焙”（给每个三角面挑一张最靠谱的输入图来上色，邻面还要配色一致），再用相机微调与可移动对象过滤（SAM3 检测到会移动的东西就别用来贴图）把脏点抹干净。\n\n## 模型里那些陌生词，用大白话打个光\n- 体素（voxel）：三维被切成小方块的拼图格，好处是“有/无”说话干脆。\n- 掩码补全（masked completion）：训练时故意遮一块，让模型学会脑补缺失处。\n- 令牌（token）：把体素或激活体素当作可学习的小颗粒，每个颗粒有自己的向量身份。\n- 几何锚定捷径（geometry-anchored shortcut）：给解码器每层加旁路，把原始噪声和几何条件直连进来，既看全局也不忘脚下这块砖。\n- 语义条件（semantic conditioning）：把多视角特征聚到三维格点上，像给每个格子一份“多相机投票”的语义提醒。\n\n## 训练集、算力和可复制性\n- 数据：真城市场景来自韩国大规模航拍，配的是用更密图像+人工清理过的三维网格；再叠两套公用城市数据做合成渲染，确保图—网格“严丝合缝”。纹理模型训练还用到了多层级图像特征（细节更能留住）。\n- 训练：体素阶段完整微调 45k 步，其余两阶段用 LoRA（低秩适配=轻量化微调）分别 35k/45k 步；8×H100，批量 64。块内分辨率 Nocc=64、潜格 Nlat=16。\n- 推理：有个“快”版 MetroMesh-Fast，把采样步数蒸馏到 3 步；城市被自动切成互相重叠 6.25m 的块，同步去噪并在重叠区做平均。\n\n## 真打擂台：极稀视角下的几何与外观\n先看极稀场景，每个块只给 4 张图（N=4）。\n\n![原论文表 1](./images/fig_4.png)\n\n*原论文表 1 · PDF 第 8 页*\n> 💡 一眼看懂上面这张表：三城对比里，MetroMesh 与 MetroMesh-Fast 的几何指标（Chamfer 距离↓、HD95↓）全面领先，连跨域城市（Guizhou，分布外）也稳。注意最右的 Time：Fast 版常常比 2DGS 快一倍以上。\n\n外观这边：\n\n![原论文表 2](./images/fig_5.png)\n\n*原论文表 2 · PDF 第 8 页*\n> 💡 一眼看懂上面这张表：Bexco 城市上，MetroMesh 系列在 PSNR、SSIM、LPIPS、KID、DINO 五项里整体拔尖；跨域城市上，CityGaussianV2 的“像素级相似”三项更高，但 MetroMesh-Fast + 贴图后处理在 KID、DINO 上更像“真图分布”，而且只花了十分之一的时间。\n\n消融实验把底牌摊开：\n\n![原论文表 3](./images/fig_6.png)\n\n*原论文表 3 · PDF 第 9 页*\n> 💡 一眼看懂上面这张表：去掉语义条件，几何和外观一起崩；去掉“掩码补全”，未观测区的几何误差立刻抬头；几何条件能压住大偏差，但若深度本身有误差，个别“已观测面”会被轻微带偏。\n\n## 为什么它能补出“被高楼挡住的那一墙”\n说白了，就是把“会不会补歪”和“能不能补全”分开治：\n- 掩码补全强迫模型学“上下文逻辑”：哪怕整片都被遮住，也要从周边楼体、道路网推断大体结构；\n- 几何锚定捷径层层塞回“现场证据”：深度反投出来的点云占据、以及每个体素位置自带的噪声信号，避免越补越飘；\n- 固定米制块让尺度千城一面：你在这座城学到的“十米宽的连廊”，换一座城还是十米，不会忽大忽小，块与块还能无缝拼起来。\n\n## 结果到底有多硬\n- 极稀视角（N=4）：三个城市里，MetroMesh/MetroMesh-Fast 的 Chamfer 距离普遍最低；跨域城市上，Fast 版 CD=1.05m、HD95=2.9m，同时用时 19.6 分钟，2DGS 要 37.6 分钟。\n- 稀疏提到 N=16：误差继续下降；有的“像素对像素”指标上，经典高斯派在跨域 PSNR/SSIM 更高，但代价是数百分钟的优化，MetroMesh-Fast + 贴图后处理在分布相似度（KID、DINO）更像真图，还快一个数量级。\n\n## 给要上手的同学：落地清单\n- 摄影侧：有航拍图、机内参和位姿；深度用 Depth Anything 3（单目度量深度=能给出米制估计）。\n- 前处理：城市切成 100m 立方块；每块选 4～16 张“最能看到它”的视角；反投点云进体素占据。\n- 推理：先体素占据，再网格，再纹理；邻块联合去噪，重叠处逐步平均；可选相机微调 + 贴图烘焙去重影。\n- 追求时效：直接选 MetroMesh-Fast；真卡在贴图耗时上，就优先开相机微调与“移动物体过滤”，常常值回票价。\n\n## 内行看门道：论文没在摘要里明说的隐藏真相与局限\n- 真相一：赢面关键不是“更大模型”，而是“补全这刀捅对了”。看消融，未观测区去掉掩码补全或去掉几何锚定捷径，CD 从 1.791m 提到 1.928m/1.873m。也就是说，最难的背立面、室外连廊，真是靠这套“遮住—复原+几何直连”扛住的。\n- 真相二：几何条件靠“深度”，能立功也会背锅。它把大偏差压下去、未观测区更稳，但若深度估计本身偏了，个别已观测面会被轻微拉歪。作者在附录专门测过：用更准的深度时，这种退步消失，收益更稳。工程上很简单——位姿和深度要尽量打准。\n- 真相三：快不完全是“采样步变少”。作者把三阶段都蒸馏到 3 步，整体提速到 1.2～2.0×；可瓶颈在后处理：解码、重建拓扑、导出网格几乎吃掉一半时间。所以要再快，优先盯重建与导出的工程链路。\n- 软肋与边界：\n  - 全被遮的内院、立面，存在多解，纹理细节在不同采样间会变；\n  - 强依赖相机位姿与度量深度，二者错了会整块平移；\n  - 城市外观最佳分布指标要上去，往往要配贴图后处理，单看生成纹理会吃点亏。\n\n## 适用场景与避坑建议\n- 适用：低成本测绘、数字孪生冷启动、灾害快速评估等“图很少还得全”的场景。\n- 训练资源不富裕？直接用作者的三阶段微调策略：体素全参，网格/纹理 LoRA；或只收敛体素与网格，纹理交给贴图烘焙兜底。\n- 采集侧务实三点：\n  - 位姿先用航测空三稳住；\n  - 深度尽量选度量型（可做比例对齐），光照多样些；\n  - 每块至少给 4 张角度差大的图，16 张更稳，特别是高层密集区。\n\n## 小结一句话\n很多人以为它是靠“堆图堆卡”，翻开消融一看，压根不是这么回事——最狠的一招，是把“看不到的那一面”当成必修课，让模型在米制世界里学会补全与对齐。\n\n## References | 参考资料与原文指路\n- 原题：MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion\n- 作者与机构：Minkyung Kwon, Youngjin Shin, Jooho Son, Sangoh Kim, Seungryong Kim（KAIST AI），Jin-Hwa Kim（NAVER AI Lab, SNU AIIS）\n- 发表：arXiv，2026\n- 链接：https://arxiv.org/abs/2612.13005\n\n> 💡 温馨提示：点击文末左下角 「阅读原文」 即可一键直达原论文页面。",
+      "images": [
+        "media/articles/2026-12-09_2612_13005/images/fig_1.png",
+        "media/articles/2026-12-09_2612_13005/images/fig_2.png",
+        "media/articles/2026-12-09_2612_13005/images/fig_3.png",
+        "media/articles/2026-12-09_2612_13005/images/fig_4.png",
+        "media/articles/2026-12-09_2612_13005/images/fig_5.png",
+        "media/articles/2026-12-09_2612_13005/images/fig_6.png"
+      ],
+      "covers": [
+        {
+          "label": "暗黑科技风封面 (2.35:1)",
+          "filename": "公众号封面_A_暗黑科技风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2612_13005/covers/cover_1.png"
+        },
+        {
+          "label": "清爽兰青风封面 (2.35:1)",
+          "filename": "公众号封面_B_兰青杂志风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2612_13005/covers/cover_2.png"
+        }
+      ],
+      "word_count": 4192
+    },
+    {
+      "slug": "2026-12-09_2612_12517",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.12517",
+      "title": "语音助手新套路：学主播先说着，结论稍后再定案",
+      "alt_titles": [
+        "别再装沉默：语音助手学主播先说后定案整套法儿",
+        "像新闻主播那样做语音助手：先说后定案全流程"
+      ],
+      "digest": "同一张卡上，后台推理、前台播报。加上承诺策略，口播准确率从83.1%升到97.6%。",
+      "orig_url": "https://arxiv.org/abs/2612.12517",
+      "body_md": "## 先别憋着，先把话接上\n\n晚高峰你在车里问一句：今晚六点到虹桥要多久？路上堵得慌，两秒过去，屏幕还在转圈。又闷了好一会儿，才憋出一个答案，这会儿人已经起火了。\n\n电视台的主播不会这样。镜头怼脸，绝不冷场。事实还在核，主播先把问题复述、把已知条件摆清楚；耳机里制作人递来结论，再一锤定音。顺、稳，也不尴尬。\n\n## 这篇论文干了件直觉上对、工程上难的事\n\n作者把“主播+制作人”的分工，硬塞进一个会同时听和说的语音模型里，用的就是这套招：\n\n- Anchor（主播，负责不冷场）——开口快、跟人聊天，把题目复述、把思路铺开，但不抢着给结论；\n- EP（执行制片，悄悄算题）——在后台推理，把数字和结论磨准；\n- Commitment policy（承诺策略，说白了就是“结论和数字不上桌，除非后台已经核过”）；\n- Pacing（节奏控制，用语速当闹钟：语音队列快没了才写下一小句，别把文字一下子写太多）。\n\n这套结构在一个 27B 的音频语言模型里跑三份工作：判断用户说完没（turn judge，回合判断）、后台推理（EP）和前台播报（Anchor）。配一个约 2B 的语音合成模块，整机一张 80GB 卡就能顶住。\n\n先上流程：\n\n![图 1｜单轮回复流程](media/articles/2026-12-09_2612_12517/images/fig_1.png)\n\n> 论文图 1 · 第 4 页。紫色是后台推理，绿色是主播按句说出的内容。两者在用户停顿时就开始工作。时间线上的 hold 表示，主播要等后台给出依据，才会说出判断或数字。\n\n## 三种老路的取舍，和这次的新路子\n\n先把词讲清：\n- Full‑duplex（全双工，边听边说）——不用等对方讲完才能回应；\n- Think first（先想后说）——沉默算完再开口，准但慢；\n- Direct（直接作答）——想一边说一边，快但容易翻车；\n- Big Bench Audio，BBA（口语推理大题集合，用真实说话来考逻辑）。\n\n这篇论文的主角叫 Anchor‑EP 架构（主播+制作人并行），核心承诺是：\n- 首句立刻给你，把气口接住；\n- 但结论和数字，等后台推理的“支撑”到了再念出来。\n\n看主表：\n\n![表 1｜同一模型的三种回答方式](media/articles/2026-12-09_2612_12517/images/fig_2.png)\n\n> 论文表 1 · 第 3 页。在同一张卡、同一组模型权重下，BBA 口播准确率从直接作答的 52.7% 升到 97.6%，接近先想后说的 98.1%。三种模式从问题结束到第一声的中位时间分别是 0.93 秒、1.22 秒和 5.58 秒。相对直接作答，BBH 和 MMSU 分别涨了 20.5 和 23.1 分，要求遵守书面格式的 IFEval 则降了 16.8 分。\n\n一句话：该慢的慢在“给结论”，该快的快在“接话茬”。\n\n## 靠策略，不靠玄学：承诺、节奏两把刀\n\n这事真正提分的是两条工程刀法。\n\n1) 承诺策略（commitment policy，结论不上桌就不算承诺）：\n- 开头用“是/否”定性，或出现数字，就先别播；\n- 先用一两句自己的话买时间（最多两次），后台还没给就再等等；\n- 想提早收尾？不行，等后台完结再收。\n\n2) 节奏控制（pacing，以语音播放进度为准）：\n- 语音队列将近见底时，主播才写下一句；\n- 这样文字不会超前太多，GPU 大头时间让给后台推理；\n- 但一定要“数上那些还没发声的字”，否则节奏就形同虚设。\n\n看受控对比，能直观看见承诺策略到底值不值：\n\n![表 6｜逐步加入承诺策略的受控对比](media/articles/2026-12-09_2612_12517/images/fig_4.png)\n\n> 论文表 6 · 第 7 页。不加承诺策略时，系统边说边想，口播准确率为 83.1%，撤回率为 11.6%。加上“暂缓结论”后，准确率升到 94.7%；再把开头表态和数字也管住，准确率达到 97.6%，撤回率降到 2.2%。首次发声的中位延迟只增加了 0.34 秒。\n\n再按题型拆一刀：\n\n![表 7｜四种题型的口播准确率](media/articles/2026-12-09_2612_12517/images/fig_5.png)\n\n> 论文表 7 · 第 8 页。每类各有 250 道题。看 Full − Direct 这一行，完整系统比直接作答在形式谬误题上提高 40.0 个百分点，导航题提高 39.6 个，计数题提高 49.2 个，谎言链题提高 50.8 个。\n\n### 等待时怎样收住合成，影响最后能不能说对\n\n![表 3｜节奏控制和语音合成的消融实验](media/articles/2026-12-09_2612_12517/images/fig_6.png)\n\n> 论文表 3 · 第 5 页。在这组 200 道题上，只按“已返回的音频”估算队列时，口播准确率是 97.5%。改为把尚未念出的文本也计入队列，却让合成器在等待时一直开着，准确率才掉到 83.5%。等待时主动结束当前合成段，准确率回到 97.0%；与第一行相比，说出答案的中位时间从 12.0 秒缩到 10.1 秒，回复从 34 个词缩到 25 个。\n\n### v2 比 v1：口播准确率从 81.8% 升到 97.1%\n\n![表 4｜v2 各配置与 v1 的口播结果](media/articles/2026-12-09_2612_12517/images/fig_3.png)\n\n> 论文表 4 · 第 6 页。看 release 一列，v2 在 1,000 道 BBA 题上口播准确率为 97.1%，v1 为 81.8%。v2 从问题结束到发出第一声的中位时间为 1.15 秒，到说出答案为 12.3 秒。首次说出的答案有 96.6% 正确，撤回率是 2.7%。\n\n## 规则怎么落地：从数据到推理再到服务\n\n- Turn judge（回合判断，听对方是不是说完了）：不是拍脑袋阈值，而是模型自己做四分类：说完、还在说、嗯哼插话、犹豫。长回合后加一个 0.5 秒“确认窗”，避免误抢话。\n- EP 何时开工：用户一停 0.2 秒就“投机性开算”（短问题 0.05 秒就起步），用户若继续说就丢弃这段草稿。这样后台能在用户最后那口气里抢到免费前置时间。\n- Character‑level streaming（字符级流式合成，边出字边出声）：首声更快，但也更容易暴露“误接话”。所以配合上面的确认窗很关键。\n- 预算与并发：后台推理 1600 token 预算，同一张卡上并发多了会降速，pacing 通过“让主播大部分时间闲着”，把 GPU 算力自动让给后台。\n\n## 训练的门道：别教坏了“主播”和“制作人”的默契\n\n- Clause‑level teacher rollouts（分句级教师展开，把未到的推理内容藏起来）：\n  - 每到句末，只给老师看“已经到达的推理+已说文本”，老师产出下一句；\n  - 没到结论前，只许复述题面、描述思路、报中间检查，禁给终局；\n  - 结论一到，1–2 句收尾。\n  - 任何“没等结论就答错”的样本，直接丢弃。\n- EP 的简化“组内相对”训练（group‑relative，小组里谁又短又对就拉谁）：\n  - 同题采 8 条推理，400 token 内到对的就加分，越短越好；\n  - 这样把中位推理长度从 313 缩到 214，系统在 MMSU、OpenBookQA、BBA 都涨分。\n- 一个权重三份工（共享骨干）：\n  - 任何一边微调，都会“外溢”影响另两边；\n  - 经验是要用系统自己的“分句轨迹回放”保护默契，普通自蒸馏回放护不住；\n  - 更理想的下一步是“共享骨干+角色小适配器”，互不干扰。\n\n## 工程实话：这套系统最容易翻车的三处\n\n- 别饿着语音合成：一旦流式合成被饿着等文本，它会自己找机会收尾，最后那句“所以答案是……”直接丢了；文本判分 97%，口播能跌到 60–70%。解决法：所有等待都要主动切段收口。\n- 更快的首声会放大“误接话”：字符流式的 0.1 秒起声把过去被掩盖的误判全暴露了，必须补上“确认窗”。\n- 节奏必须按“未发声文本”计时：只看“已产出的音频”会低估队列；算上未发声的文本后，还要在等待时切段，避免合成器过早收尾。\n\n## 这玩意儿该用在哪，不该用在哪\n\n- 高价值场景：报价格、算总额、查规则、给路线、教题、把多条事实串起来的问答——统统能边聊边想，不卡壳。\n- 提升不大的：背名字那类一口答的短事实（SD‑QA 只涨 3 分），因为现在的承诺策略主要盯“是非词和数字”，还没把“实体名”管住，这是作者下一步要做的。\n- 明确代价：需要严格书面格式的任务（比如 IFEval 的各种小条款）会掉分，这套是为“说话”而不是“写 JSON”生的。\n\n## 给落地团队的速用清单\n\n- 模式切换：默认走 Anchor‑EP；若检测到“极短的背诵式回忆题”，可直接直答；若创作型长文任务，切 Think first。\n- 首声体验：短问句 0.05 秒就准备首句，长问句加 0.5 秒确认窗；\n- 承诺规则最小集：管住 verdict 词、任何数字、以及“收尾”；\n- 节奏实现要点：用文本时长估计与已返音频取最大；等待超阈值就切段收口；\n- 数据与微调：严禁把“思路写 A、答案写 B”的样本喂给主播，否则它会学会无视后台；回放请用系统自己的分句轨迹。\n\n## 内行看门道：论文没在摘要里明说的隐藏真相与局限\n\n- 真相一：提分的关键不在花哨结构，而是极简的“承诺策略”。同权重同卡，边说边想若不设“承诺”，口播 83.1%；只“压结论句”到 94.7%；把“是非词+数字”也管住，才到 97.6%，撤回从 11.6% 砍到 2.2%。这基本是用规则把嘴管住，等脑子跟上。\n- 真相二：节奏不是锦上添花，是保命线。把待播文本算进队列后，等待时仍持续合成，口播准确率会掉到 83.5%；等待时主动切段，准确率回到 97.0%，相对原方案还能把答案时间前移约 2 秒，字数更短，说明“把算力让给后台”这件事确实发生了。\n- 真相三：共享权重很省卡，但角色互相“带偏”。微调身份话术时，只要思路和答案打架，主播立刻学坏，准确率能从 96% 掉到 79–85%。想长久演进，恐怕得上“共享骨干+角色适配器分离”。\n- 局限与未决：\n  - 目前承诺策略没把实体名管住，所以 SD‑QA 涨幅小；\n  - 这套对话节奏更讨好人，但“你愿不愿意等 5.6 秒沉默换更早的答案”这事，作者还没做用户听感对比；\n  - 评测依赖转写和大模型判分，ASR 与判官的偏差并未单独估计。\n\n## 小结成一句工程判断\n\n把底牌掀开看，提分不是玄学：就是把该快的地方“放行”、该稳的地方“上闸”，再用节奏把算力让给后台。就这两刀，价值就出来了。\n\n---\n\n## 参考资料与原文指路（References）\n\n- 原题：Speak Early, Commit Late: An Anchor‑Producer Architecture for Thinking While Speaking in a Full‑Duplex Voice Model\n- 作者：Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang 等\n- 机构：Adventists AI、浙江大学、弗吉尼亚大学、悉尼大学 等\n- 年份：2026\n- arXiv：https://arxiv.org/abs/2612.12517\n\n> 💡 温馨提示：点击文末左下角 「阅读原文」 即可一键直达原论文页面。",
+      "raw_mdnice_md": "## 先别憋着，先把话接上\n\n晚高峰你在车里问一句：今晚六点到虹桥要多久？路上堵得慌，两秒过去，屏幕还在转圈。又闷了好一会儿，才憋出一个答案，这会儿人已经起火了。\n\n电视台的主播不会这样。镜头怼脸，绝不冷场。事实还在核，主播先把问题复述、把已知条件摆清楚；耳机里制作人递来结论，再一锤定音。顺、稳，也不尴尬。\n\n## 这篇论文干了件直觉上对、工程上难的事\n\n作者把“主播+制作人”的分工，硬塞进一个会同时听和说的语音模型里，用的就是这套招：\n\n- Anchor（主播，负责不冷场）——开口快、跟人聊天，把题目复述、把思路铺开，但不抢着给结论；\n- EP（执行制片，悄悄算题）——在后台推理，把数字和结论磨准；\n- Commitment policy（承诺策略，说白了就是“结论和数字不上桌，除非后台已经核过”）；\n- Pacing（节奏控制，用语速当闹钟：语音队列快没了才写下一小句，别把文字一下子写太多）。\n\n这套结构在一个 27B 的音频语言模型里跑三份工作：判断用户说完没（turn judge，回合判断）、后台推理（EP）和前台播报（Anchor）。配一个约 2B 的语音合成模块，整机一张 80GB 卡就能顶住。\n\n先上流程：\n\n![图 1｜单轮回复流程](./images/fig_1.png)\n\n> 论文图 1 · 第 4 页。紫色是后台推理，绿色是主播按句说出的内容。两者在用户停顿时就开始工作。时间线上的 hold 表示，主播要等后台给出依据，才会说出判断或数字。\n\n## 三种老路的取舍，和这次的新路子\n\n先把词讲清：\n- Full‑duplex（全双工，边听边说）——不用等对方讲完才能回应；\n- Think first（先想后说）——沉默算完再开口，准但慢；\n- Direct（直接作答）——想一边说一边，快但容易翻车；\n- Big Bench Audio，BBA（口语推理大题集合，用真实说话来考逻辑）。\n\n这篇论文的主角叫 Anchor‑EP 架构（主播+制作人并行），核心承诺是：\n- 首句立刻给你，把气口接住；\n- 但结论和数字，等后台推理的“支撑”到了再念出来。\n\n看主表：\n\n![表 1｜同一模型的三种回答方式](./images/fig_2.png)\n\n> 论文表 1 · 第 3 页。在同一张卡、同一组模型权重下，BBA 口播准确率从直接作答的 52.7% 升到 97.6%，接近先想后说的 98.1%。三种模式从问题结束到第一声的中位时间分别是 0.93 秒、1.22 秒和 5.58 秒。相对直接作答，BBH 和 MMSU 分别涨了 20.5 和 23.1 分，要求遵守书面格式的 IFEval 则降了 16.8 分。\n\n一句话：该慢的慢在“给结论”，该快的快在“接话茬”。\n\n## 靠策略，不靠玄学：承诺、节奏两把刀\n\n这事真正提分的是两条工程刀法。\n\n1) 承诺策略（commitment policy，结论不上桌就不算承诺）：\n- 开头用“是/否”定性，或出现数字，就先别播；\n- 先用一两句自己的话买时间（最多两次），后台还没给就再等等；\n- 想提早收尾？不行，等后台完结再收。\n\n2) 节奏控制（pacing，以语音播放进度为准）：\n- 语音队列将近见底时，主播才写下一句；\n- 这样文字不会超前太多，GPU 大头时间让给后台推理；\n- 但一定要“数上那些还没发声的字”，否则节奏就形同虚设。\n\n看受控对比，能直观看见承诺策略到底值不值：\n\n![表 6｜逐步加入承诺策略的受控对比](./images/fig_4.png)\n\n> 论文表 6 · 第 7 页。不加承诺策略时，系统边说边想，口播准确率为 83.1%，撤回率为 11.6%。加上“暂缓结论”后，准确率升到 94.7%；再把开头表态和数字也管住，准确率达到 97.6%，撤回率降到 2.2%。首次发声的中位延迟只增加了 0.34 秒。\n\n再按题型拆一刀：\n\n![表 7｜四种题型的口播准确率](./images/fig_5.png)\n\n> 论文表 7 · 第 8 页。每类各有 250 道题。看 Full − Direct 这一行，完整系统比直接作答在形式谬误题上提高 40.0 个百分点，导航题提高 39.6 个，计数题提高 49.2 个，谎言链题提高 50.8 个。\n\n### 等待时怎样收住合成，影响最后能不能说对\n\n![表 3｜节奏控制和语音合成的消融实验](./images/fig_6.png)\n\n> 论文表 3 · 第 5 页。在这组 200 道题上，只按“已返回的音频”估算队列时，口播准确率是 97.5%。改为把尚未念出的文本也计入队列，却让合成器在等待时一直开着，准确率才掉到 83.5%。等待时主动结束当前合成段，准确率回到 97.0%；与第一行相比，说出答案的中位时间从 12.0 秒缩到 10.1 秒，回复从 34 个词缩到 25 个。\n\n### v2 比 v1：口播准确率从 81.8% 升到 97.1%\n\n![表 4｜v2 各配置与 v1 的口播结果](./images/fig_3.png)\n\n> 论文表 4 · 第 6 页。看 release 一列，v2 在 1,000 道 BBA 题上口播准确率为 97.1%，v1 为 81.8%。v2 从问题结束到发出第一声的中位时间为 1.15 秒，到说出答案为 12.3 秒。首次说出的答案有 96.6% 正确，撤回率是 2.7%。\n\n## 规则怎么落地：从数据到推理再到服务\n\n- Turn judge（回合判断，听对方是不是说完了）：不是拍脑袋阈值，而是模型自己做四分类：说完、还在说、嗯哼插话、犹豫。长回合后加一个 0.5 秒“确认窗”，避免误抢话。\n- EP 何时开工：用户一停 0.2 秒就“投机性开算”（短问题 0.05 秒就起步），用户若继续说就丢弃这段草稿。这样后台能在用户最后那口气里抢到免费前置时间。\n- Character‑level streaming（字符级流式合成，边出字边出声）：首声更快，但也更容易暴露“误接话”。所以配合上面的确认窗很关键。\n- 预算与并发：后台推理 1600 token 预算，同一张卡上并发多了会降速，pacing 通过“让主播大部分时间闲着”，把 GPU 算力自动让给后台。\n\n## 训练的门道：别教坏了“主播”和“制作人”的默契\n\n- Clause‑level teacher rollouts（分句级教师展开，把未到的推理内容藏起来）：\n  - 每到句末，只给老师看“已经到达的推理+已说文本”，老师产出下一句；\n  - 没到结论前，只许复述题面、描述思路、报中间检查，禁给终局；\n  - 结论一到，1–2 句收尾。\n  - 任何“没等结论就答错”的样本，直接丢弃。\n- EP 的简化“组内相对”训练（group‑relative，小组里谁又短又对就拉谁）：\n  - 同题采 8 条推理，400 token 内到对的就加分，越短越好；\n  - 这样把中位推理长度从 313 缩到 214，系统在 MMSU、OpenBookQA、BBA 都涨分。\n- 一个权重三份工（共享骨干）：\n  - 任何一边微调，都会“外溢”影响另两边；\n  - 经验是要用系统自己的“分句轨迹回放”保护默契，普通自蒸馏回放护不住；\n  - 更理想的下一步是“共享骨干+角色小适配器”，互不干扰。\n\n## 工程实话：这套系统最容易翻车的三处\n\n- 别饿着语音合成：一旦流式合成被饿着等文本，它会自己找机会收尾，最后那句“所以答案是……”直接丢了；文本判分 97%，口播能跌到 60–70%。解决法：所有等待都要主动切段收口。\n- 更快的首声会放大“误接话”：字符流式的 0.1 秒起声把过去被掩盖的误判全暴露了，必须补上“确认窗”。\n- 节奏必须按“未发声文本”计时：只看“已产出的音频”会低估队列；算上未发声的文本后，还要在等待时切段，避免合成器过早收尾。\n\n## 这玩意儿该用在哪，不该用在哪\n\n- 高价值场景：报价格、算总额、查规则、给路线、教题、把多条事实串起来的问答——统统能边聊边想，不卡壳。\n- 提升不大的：背名字那类一口答的短事实（SD‑QA 只涨 3 分），因为现在的承诺策略主要盯“是非词和数字”，还没把“实体名”管住，这是作者下一步要做的。\n- 明确代价：需要严格书面格式的任务（比如 IFEval 的各种小条款）会掉分，这套是为“说话”而不是“写 JSON”生的。\n\n## 给落地团队的速用清单\n\n- 模式切换：默认走 Anchor‑EP；若检测到“极短的背诵式回忆题”，可直接直答；若创作型长文任务，切 Think first。\n- 首声体验：短问句 0.05 秒就准备首句，长问句加 0.5 秒确认窗；\n- 承诺规则最小集：管住 verdict 词、任何数字、以及“收尾”；\n- 节奏实现要点：用文本时长估计与已返音频取最大；等待超阈值就切段收口；\n- 数据与微调：严禁把“思路写 A、答案写 B”的样本喂给主播，否则它会学会无视后台；回放请用系统自己的分句轨迹。\n\n## 内行看门道：论文没在摘要里明说的隐藏真相与局限\n\n- 真相一：提分的关键不在花哨结构，而是极简的“承诺策略”。同权重同卡，边说边想若不设“承诺”，口播 83.1%；只“压结论句”到 94.7%；把“是非词+数字”也管住，才到 97.6%，撤回从 11.6% 砍到 2.2%。这基本是用规则把嘴管住，等脑子跟上。\n- 真相二：节奏不是锦上添花，是保命线。把待播文本算进队列后，等待时仍持续合成，口播准确率会掉到 83.5%；等待时主动切段，准确率回到 97.0%，相对原方案还能把答案时间前移约 2 秒，字数更短，说明“把算力让给后台”这件事确实发生了。\n- 真相三：共享权重很省卡，但角色互相“带偏”。微调身份话术时，只要思路和答案打架，主播立刻学坏，准确率能从 96% 掉到 79–85%。想长久演进，恐怕得上“共享骨干+角色适配器分离”。\n- 局限与未决：\n  - 目前承诺策略没把实体名管住，所以 SD‑QA 涨幅小；\n  - 这套对话节奏更讨好人，但“你愿不愿意等 5.6 秒沉默换更早的答案”这事，作者还没做用户听感对比；\n  - 评测依赖转写和大模型判分，ASR 与判官的偏差并未单独估计。\n\n## 小结成一句工程判断\n\n把底牌掀开看，提分不是玄学：就是把该快的地方“放行”、该稳的地方“上闸”，再用节奏把算力让给后台。就这两刀，价值就出来了。\n\n---\n\n## 参考资料与原文指路（References）\n\n- 原题：Speak Early, Commit Late: An Anchor‑Producer Architecture for Thinking While Speaking in a Full‑Duplex Voice Model\n- 作者：Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang 等\n- 机构：Adventists AI、浙江大学、弗吉尼亚大学、悉尼大学 等\n- 年份：2026\n- arXiv：https://arxiv.org/abs/2612.12517\n\n> 💡 温馨提示：点击文末左下角 「阅读原文」 即可一键直达原论文页面。",
+      "images": [
+        "media/articles/2026-12-09_2612_12517/images/fig_1.png",
+        "media/articles/2026-12-09_2612_12517/images/fig_2.png",
+        "media/articles/2026-12-09_2612_12517/images/fig_3.png",
+        "media/articles/2026-12-09_2612_12517/images/fig_4.png",
+        "media/articles/2026-12-09_2612_12517/images/fig_5.png",
+        "media/articles/2026-12-09_2612_12517/images/fig_6.png"
+      ],
+      "covers": [
+        {
+          "label": "暗黑科技风封面 (2.35:1)",
+          "filename": "公众号封面_A_暗黑科技风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2612_12517/covers/cover_1.png"
+        },
+        {
+          "label": "清爽兰青风封面 (2.35:1)",
+          "filename": "公众号封面_B_兰青杂志风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2612_12517/covers/cover_2.png"
+        }
+      ],
+      "word_count": 4212
+    },
+    {
+      "slug": "2026-12-09_2605_15195",
+      "date": "2026-12-09",
+      "arxiv_id": "2605.15195",
+      "title": "砍掉70%显存、快了50倍！照片一秒变3D的“ChatGPT时刻”来了",
+      "alt_titles": [],
+      "digest": "牛津大学与 Meta 最新百亿参数模型：省下 70% 显存、提速 50 倍，还顺手给机器人装上了“立体眼睛”。",
+      "orig_url": "https://arxiv.org/abs/2605.15195",
+      "body_md": "你有没有想过这样一个画面：\n\n掏出手机，对着草地上正撒欢乱跑的金毛连拍几张照片，或者从热闹街口的视频里随手截几帧画面，扔给 AI——**一眨眼的工夫，它就能把这几张平平无奇的平面照片，“捏”成一个可以 360 度自由旋转的 3D 立体世界，连小狗跑动的轨迹、路人和镜头隔了多远都算得分毫不差。**\n\n放在以前，这几乎是一件让电脑“算到风扇狂转”的苦差事。\n\n过去几十年，想靠几张普通照片还原立体空间，传统软件用的是特别“死心眼”的笨办法：在几十张照片的成千上万个角落里，挨个去比对哪个是同一个桌角、哪块是同一块地砖，然后列出一大堆几何方程反复微调对齐（专业圈子里管这叫 **SfM，运动恢复结构**，最经典的老牌软件叫 `COLMAP`）。\n\n这套老办法虽然准，但有两个让人抓狂的毛病：\n1. **慢得像蜗牛**：拍几十张照片扔进去，动辄要解上几分钟甚至几十分钟的方程；\n2. **看见动的东西就“晕”**：它默认整个世界都是静止不动的石膏像。一旦画面里有行人走过、汽车开过，方程当场被带偏，算出来的空间位置能歪到十万八千里。\n\n那能不能别解方程了，让 AI 像人眼一样，“扫一眼照片”就凭直觉脑补出整个三维空间？\n\n去年，牛津大学和 Meta 团队造出了第一代“看一眼就出 3D”的模型（`VGGT`，一举拿下了当年顶会的最佳论文），把这种**不用反复解方程、照片过一遍神经网络就直接吐出三维结果**的新路子（行话叫 **前馈式三维重建，Feed-forward 3D Reconstruction**）彻底跑通了。\n\n而就在最新放出的重磅升级版 **VGGT-Ω** 里，原班人马（甚至拉上了 `COLMAP` 的原作者）干了一件更疯狂的事：他们一口气把模型扩到了 **100 亿参数（10B）**，喂进了**上千万段日常视频**，把速度拉到了传统动态方法的 **50 倍**——第一次在三维立体视觉里，试出了像 ChatGPT 那样的**“大力出奇迹”时刻（专业叫 Scaling Law，规模定律，说白了就是：只要脑容量给够、好教材喂够，AI 的立体空间感就会顺着直线一路狂飙）**！\n\n**他们的结论只有一句话：这套路子不仅管用，而且三维视觉的天花板，还远没有喂饱。**\n\n![图1：模型规模与数据规模带来的性能提升曲线](media/articles/2026-12-09_2605_15195/images/fig1_scaling_law.png)\n\n> 💡 **一眼看懂上面这张核心证据图（原论文图 1）：**\n> 纵轴 `Point Error ↓` 是三维点云误差，**越往下代表算出来的 3D 世界越准**。\n> - 看上图 **(a)**：把模型体积从 5 亿（0.5B）一路涨到 100 亿参数（10B），误差从 `0.107` 一路滑到 `0.046`；\n> - 看下图 **(b)**：把训练视频从两千段扩到两百万段（`10⁶` 量级），误差更是从 `0.275` 断崖式暴跌到 `0.073`！整条线干净得像尺子画出来的一样，甚至完全没有见顶走平的迹象。\n\n今天这篇文章，我们就把晦涩的公式外衣剥掉，聊聊牛津和 Meta 到底是怎么把这头百亿参数的 3D 巨兽训出来的，以及论文字里行间藏着哪些**一般人根本不会告诉你的工程真相**。\n\n---\n\n## 一、想堆到 100 亿参数？先拿手术刀砍掉 70% 的显存\n\n很多人以为大厂做大模型就是无脑堆显卡。其实不是——如果直接拿去年第一代 `VGGT` 的老架构硬扩到 100 亿参数，哪怕给 Meta 128 张顶配的 96GB H100 显卡，显存也会当场爆掉。\n\n为什么老架构这么吃显存？作者拿着放大镜排查出了三个“吞金兽”，并挨个动了手术：\n\n### 第一刀：取消 25% 的“全员像素大会”，改派 16 个代表开小会\n\n当你给模型喂进 20 张不同角度的照片时，模型怎么知道第 1 张图里的桌角，就是第 15 张图里的同一个桌角？\n\n以前的办法叫 **Global Attention（全局自注意力，说白了就是“让所有照片里的成千上万个像素块拉进同一个大群，两两互相私聊核对一遍”）**。照片一多，群里人数翻倍，两两私聊的次数就会按**平方级**爆炸。\n\n但作者把老模型第 13 层的“群聊记录”调出来一看，乐了：\n\n![图3：原版 VGGT 全局注意力的稀疏性可视化](media/articles/2026-12-09_2605_15195/images/fig3_sparse_attention.png)\n\n**看图说话**：中间那张深蓝色大图 `(b)` 就是像素之间的聊天热度，除了斜对角线和零星几个亮点，**99% 的地方全是深蓝色的“零交流”**！右边柱状图 `(c)` 更直观，绝大多数注意力数值都挤在 `0.00` 附近。也就是说，让所有像素每层都开全员大会，纯属算力浪费。\n\n于是作者设计了 **Scene-Token Attention（场景代表注意力）**：\n- 给每张照片只配 **1 个“相机代表”（Camera Token）**和 **16 个“场景代表”（Scene Tokens）**；\n- 把网络里 **25% 的“全员像素大会”直接取消**，改成**只让每张图的 16 个场景代表凑一桌开小会**，互通完全局三维信息后，再回到各自的照片内部传达精神（**Frame Attention，帧内注意力**）。\n\n为什么不多换一点？作者老老实实试过了：如果 100% 全换成代表开小会，主干计算量虽然能暴降到原来的 **6%**，但三维精度会明显跳水；而**只换掉 25%，精度几乎零损失（误差仅从 0.071 微变到 0.073），白捡一大截算力**。\n\n### 第二刀：拆掉高清卷积头，换成“拼马赛克瓷砖”\n\n老模型在最后输出高清深度图时，用的是经典的 **DPT 解码头（一种带多层高分辨率卷积的解码网络）**。这玩意儿有个极坑的特性：参数量看着不大，但在训练时为了反向传播求导，必须在显卡里存下好几张超高清的中间特征图（专业叫**激活值显存**）。这块的显存连常用的分布式切分技术都省不掉。\n\n作者干脆把高于原图 `1/4` 分辨率的卷积层全拆了，换成了 **单层 MLP + Pixel Shuffle（全连接层 + 像素重排，你可以理解成：不在高清大图上硬涂抹，而是先在 `1/4` 缩略图上给每个格子一口气算出 16 个数字，然后像拼瓷砖一样直接把这 16 个数字摊开成 `4×4` 的高清像素格）**。这一招几乎不占额外显存，效果还一点没掉。\n\n### 第三刀：“裁撤多余部门，但保留四门期末考试”\n\n第一代 `VGGT` 发现一个规律：同时让模型预测深度图、三维点云图、还有跨图追踪特征（这叫**多任务学习**），模型会学得更聪明。但代价是模型屁股后面得挂三个庞大的密集输出头，显存根本扛不住。\n\n`VGGT-Ω` 想出了一个极妙的偷懒办法——**推理干活时只保留“深度图”这 1 个密集输出头 + 1 个一步到位的轻量相机头；但平时训练改卷子（算损失函数 Loss）时，照样考它四门功课！**\n\n![图2：VGGT-Ω 整体架构图](media/articles/2026-12-09_2605_15195/images/fig2_architecture.png)\n\n看上面这张架构图（原论文图 2）右下角的两个虚线框，写着 **`Training only`（仅在训练时计算）**：\n- 没有单独的“三维点云头”怎么办？直接拿刚预测出来的**深度图 + 相机位置**，套用高中立体几何公式现场反推成三维点，去跟标准答案对账（**Point Loss，反投影点云损失**——只要相机歪一点或深度错一点，拼出来的立体点就会错位，逼着相机和深度严丝合缝）；\n- 没有“特征追踪头”怎么办？直接抽主干网络最后一层输出的图像块特征，拍到同一个真实三维点的拉近、不是同一个点的推远（**Matching Loss，特征匹配损失**）。\n\n**三刀砍完，奇迹发生了：精度几乎没变，训练显存直接降到了老版的 30% 左右！** 百亿参数扩张的显存墙，就这么被砸穿了。\n\n---\n\n## 二、为什么别人看见动车就晕，它却能还原“动态 4D 世界”？\n\n砸穿显存墙后，下一个问题来了：去哪找喂饱 100 亿参数的三维数据？\n\n实验室里用激光雷达扫出来的静态房间数据就那么点，真正的海量富矿是**网上的日常视频**。但日常视频里，街上的车在跑、球场上的人在跳——也就是**动态场景（专业上把“三维空间 + 时间变化”叫 4D 重建）**。\n\n前两年很火的一派模型（比如 `DUSt3R` 家族），思路是让神经网络直接猜**“每张照片里的每个像素，放在同一个固定世界坐标系里的 `(X, Y, Z)` 位置”**，然后再反推相机在哪。这套逻辑在静态房间里神准，但一遇到开动的汽车就抓瞎了——第 1 秒车在路口东边，第 3 秒车开到了西边，它在世界坐标系里根本没有固定位置！除非你先专门把动的车抠掉，否则算出来的相机肯定被带沟里去。\n\n而 `VGGT-Ω` 的输出设计天生就避开了这个坑。它把任务彻底拆成了两件独立的事：\n1. **相机头**只管看静止的大楼、地面和树木，稳稳算出**“这一瞬间相机自己在哪”**；\n2. **深度头**不管物体动不动，只管算出**“快门按下的这一瞬间，画面里每个像素离当前镜头有多远”**。\n\n这两样东西一结合，静止的街道拼成了稳固的 3D 背景，而每一帧都在跑的网球运动员和车流，自然就在这个背景里连成了流畅的 **4D 动态轨迹**——推理时根本不需要先去分割谁在动、谁没动！\n\n![图4：VGGT-Ω 在静态、动态与极端场景下的真实重建效果](media/articles/2026-12-09_2605_15195/images/fig4_qualitative_results.png)\n\n> 📌 **看上面这张实测重建图（原论文图 4）：**\n> 左上是 64 帧还原的环岛动态车流（`Traffic flow`），右上仅用 4 帧就把打网球小哥的连续挥拍跑动轨迹（`Tennis`）放进了同一个三维球场里；下面甚至连海岸线航拍和光线诡异的**水下珊瑚礁（右下 32 帧）**都能直接抠出完整的立体结构。\n\n---\n\n## 三、4000 万段视频狠心扔掉 98%：大厂洗数据的“洁癖”有多可怕？\n\n既然要喂海量互联网风格视频，怎么给这些没测过激光雷达的普通视频标上“三维标准答案”（行业里叫 **Pseudo Ground Truth，伪真值标签**）？\n\n之前不少团队图省事，直接用现成的动态重建工具（比如 `MegaSaM`）批量跑一遍视频当教材。但牛津和 Meta 团队实测后发现：**这种粗制滥造的伪标签大部分都不够准，喂多了反而把大模型喂傻了。**\n\n于是他们搞了一条堪称“变态级洁癖”的**六道筛子流水线**，拿内部 **4000 万段网感视频**开刀：\n1. **第一筛（视觉大模型 VLM 初筛，直接砍掉 90%！）**：先让多模态大模型审片——切过镜头的、运动模糊的、满屏大水印的，砍掉 50%；相机站桩没怎么挪窝（缺少立体视差）或者白墙太多算不准的，再砍掉 40%！**第一关只放行最干净的 10%。**\n2. **第二筛（框出活动物体屏蔽掉）**：用开放目标检测模型 `Grounding DINO` 把画面里所有可能动的物体（人、车、动物等）全框出来贴上封条——接下来的相机解算绝不采信它们身上的点。\n3. **第三筛（四大匹配算法联手找点）**：在剩下的干净静态背景上，同时派出 4 套新老特征匹配算法联合找跨帧对应点。\n4. **第四筛（经典老大哥 `COLMAP` 严苛验算）**：跑完整的几何平差。只要一个视频里有超过 `0.5%` 的帧没对齐（要求注册率 `≥ 99.5%`！），或者算出来的镜头视野畸变稍微有点邪门，整段视频直接进垃圾桶。\n5. **第五筛（多视角交叉对账）**：把第 1 帧算出的深度投到第 5 帧去比对，不一致的像素全标为无效；有效深度像素不到 `5%` 的视频，再扔！\n6. **第六筛（人工亲手标 1000 段训出“AI 质检员”）**：团队专门人工检验标注了 500 段静态 + 500 段动态结果，训练了一套由 `XGBoost + 随机森林 + CatBoost` 组成的质检分类器，根据相机轨迹平顺度、朝向一致性做最后一道生死裁决。\n\n**4000 万段视频进厂，最后活着出来的只有 80 万段（60 万静态 + 20 万动态），淘汰率高达 98%！** 再加上严格清洗过的公开与合成数据集（作者甚至把前代常用的 `Kubric` 和 `PointOdyssey` 数据集都踢了，因为嫌弃它们背景几何是假贴图），最终攒出了 **400 万段高纯度 3D 序列——足足是上一代 VGGT 的 15 倍以上。**\n\n那剩下没拿到三维标签的几千万段视频就白扔了吗？也没有！\n\n作者借鉴了视觉自监督名作 `DINO` 的思路，搞了个**“三明治自监督训练法”**：\n- 先用 400 万段精品有标签数据老老实实训 **16 万步**打好底子；\n- 接着复制出一个“老师模型”和一个“学生模型”，喂进 **1800 万段无标签视频**训 **5 万步**：故意把给学生看的画面调色、涂糊、旋转 90 度、挖掉几块，**甚至把视频帧的先后顺序彻底打乱（强行更换三维参考原点）**，逼着学生在百般刁难下算出的特征、相机和深度，必须跟画面干净的老师模型对齐（期间锁死输出头防止作弊坍塌）；\n- 最后再用精品有标签数据**回炉微调 3 万步**，把跑偏的一丁点尺度刻度重新拧紧！\n\n---\n\n## 四、战绩有多猛？不仅刷爆 3D 榜单，还顺手带飞了机器人\n\n这套组合拳打下来，成绩单非常夸张。作者在 3 个静态基准（`7 Scenes`、`NRGBD`、`ETH3D`）和 3 个高难度动态基准（`DyCheck`、`Sintel`、`TUM-Dynamic`）上拉出了所有强敌同台比武：\n\n![表1：静态与动态基准上的相机位姿估计对比](media/articles/2026-12-09_2605_15195/images/tab1_camera_pose.png)\n\n![表2：静态与动态基准上的深度估计精度对比](media/articles/2026-12-09_2605_15195/images/tab2_depth_estimation.png)\n\n**怎么读这两张成绩表？只看最关键的两处：**\n1. 看表 1 右侧高难动态动画电影基准 **`Sintel` 的 `AUC@3°`**（代表相机角度误差小于 3 度的严格准确率，越高越好）：\n   - 之前所有一步到位的前馈模型（`VGGT`、`PI3`、`Depth Anything 3 / DA3`）都在 **14~16 分**徘徊，打不过慢吞吞做后期优化的动态霸主 `MegaSaM`（**22.5 分**）；\n   - 而 `VGGT-Ω` 的 10B 版本直接飙到了 **40.0 分**——**相对暴涨 77%，而且推理速度比 `MegaSaM` 快了整整 50 倍！**（哪怕只看 10 亿参数的 `Ours-1B` 轻量版，也拿到了 **35.3 分**，同样实现了降维打击）。\n2. 看表 2 的深度预测准确率 **`δ₁.₂₅`**（预测距离在真实距离 1.25 倍误差以内的合格像素比例，越高越好）：在 `Sintel` 上从 `MegaSaM` 的 **74.1%**、`DA3` 的 **86.1%** 一举推高到了 **93.5%**，静态数据集 `NRGBD` 和 `ETH3D` 更是刷到了 **99.7% / 99.8%** 的近乎满分。\n\n### 更让人兴奋的彩蛋：白送具身智能机器人一个“3D 空间外挂”\n\n现在最火的机器人路线叫 **VLA（视觉—语言—动作大模型，就是让机器人看摄像头画面、听人类指令直接控制机械臂干活）**。但现有的机器人大模型大多用的是纯 2D 视觉编码器，经常因为“缺乏立体空间纵深感”抓空或者撞到桌子。\n\n作者做了一个极简单的实验：把 `VGGT-Ω` 彻底冻结（完全不改参数），只把每帧提取出来的那 **16 个“场景代表”（Scene Tokens）** 顺手塞给开源机器人强基线 `OpenVLA-OFT` 当额外输入：\n\n![表3：在 LIBERO 机器人操作基准上的成功率提升](media/articles/2026-12-09_2605_15195/images/tab3_libero_vla.png)\n\n在著名的 `LIBERO` 机器人操作测试上，原本就已经高达 **97.1%** 的平均成功率，直接被推到了 **98.5%**（几乎消灭了一半的剩余失败案例！），其中最难的长程多步操作（`Long SR`）从 **94.5% 涨到了 96.7%**。这证明那区区 16 个浓缩数字里，真的装满了高质量的三维空间几何常识。\n\n---\n\n## 五、内行看门道：论文没在摘要里明说的 3 个“隐藏真相”\n\n如果只看到上面这些，那还只是看个热闹。把整篇论文的消融实验和附录细节抠透，你会发现三个特别有意思的真相：\n\n> 🔍 **真相一：它那 3 项精妙的架构改造，本身其实“一分钱精度都没涨”！**\n> 翻到论文第 8 页的消融实验就会发现：把 25% 全局注意力换成场景代表，三维点误差其实从 `0.071` 微退到了 `0.073`；把多个密集输出头砍成单个头加多任务损失，误差也比满配多头（`0.070`）微亏了一丁点。**那为什么还要改？** 因为不砍这三刀，显存根本装不下！**架构瘦身的真正功劳不是“花哨提分”，而是替“15 倍数据 + 100 亿参数”砸开了大门**——在绝对的规模红利（误差从 `0.275` 砸到 `0.046`）面前，那 `0.002` 的架构妥协完全不值一提。\n\n**真相二：那 20 万段洗出来的真实动态视频，其实并没有标出“运动物体本身”的真值深度！**\n仔细看洗数据流水线的第二步：作者用检测框把真实视频里走动的人和车**全都屏蔽剔除了**，后面跑的 `COLMAP` 其实只标出了静态街道背景的深度和相机轨迹。那模型是怎么把打网球的人和跑动的车算得这么准的？秘诀在于**“真假混喂”**：真实视频教模型“有动态干扰时怎么稳住相机和背景”，而大批高逼真**合成动态数据集**（比如带完美真值深度的虚拟人体和自动驾驶仿真数据）教模型“运动的人和车长什么立体形状”，两相融合才炼出了真本事。\n\n**真相三：超长连续视频依然是它的软肋，而这恰恰是留给普通研究者的机会。**\n为了保精度，`VGGT-Ω` 只敢替掉 25% 的全局注意力，**剩下 75% 的层依然要让所有输入帧的所有像素互相算注意力**（训练时每次最多只喂 24 帧）。如果你真拿自动驾驶汽车连续开 10 分钟的几千帧视频直接往里塞，那 75% 的全局注意力照样会撑爆显存。\n\n---\n\n## 六、写在最后：我们普通团队能从中学到什么？\n\n读完 `VGGT-Ω`，最直观的感受是三维视觉领域的“重工业化”——**128 张 96GB H100 显卡 + 4000 万段视频清洗库**，意味着普通高校和中小团队已经完全没必要去跟巨头硬拼“从头预训练一个三维基座大模型”了。\n\n但它也同时打开了两扇极有价值的大门：\n1. **数据质量永远大于数据数量**：宁可把 4000 万段视频狠心扔掉 98% 只留 80 万精品，甚至主动踢掉背景造假的老牌开源数据集，也绝不往大模型里喂脏几何——这套“用 VLM 初筛 + 几何交叉验算 + 小样本训质检裁判”的洗数据方法论，在任何垂类领域都完全可以照搬。\n2. **站在巨人的肩膀上“白嫖” 3D 先验**：一旦它的轻量版权重（论文提供了 `200M / 500M / 1B` 规格）开放，无论你是做机器人抓取、无人机导航还是自动驾驶端到端规划，完全不需要自己去训三维重建——**直接冻结它，抽每帧那 16 个浓缩的 `Scene Tokens` 给你的下游策略当“立体眼镜”**，用极小的算力代价就能吃到百亿级三维基座模型的空间红利。\n\n三维视觉的“大力出奇迹”时代才刚刚拉开序幕，好戏还在后头。\n\n---\n\n## 参考资料与原文指路（References）\n\n如果你想进一步查看论文里的完整数学推导与实验细节，可以通过以下官方渠道获取原文：\n\n- **论文标题**：*VGGT-Ω*\n- **作者团队**：Jianyuan Wang, Minghao Chen, Shangzhan Zhang, Nikita Karaev, Johannes Schönberger, Patrick Labatut, Piotr Bojanowski, David Novotny, Andrea Vedaldi, Christian Rupprecht（牛津大学 Visual Geometry Group & Meta AI）\n- **发表出处**：IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), pp. 21486–21499\n- **arXiv 论文主页**：[https://arxiv.org/abs/2605.15195](https://arxiv.org/abs/2605.15195)\n- **CVPR 官方公开版全文（含 PDF 与补充材料）**：[https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGT-ohm_CVPR_2026_paper.html](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGT-ohm_CVPR_2026_paper.html)\n\n> **💡 温馨提示**：点击文末左下角 **「阅读原文」** 即可一键直达原论文页面。\n",
+      "raw_mdnice_md": "你有没有想过这样一个画面：\n\n掏出手机，对着草地上正撒欢乱跑的金毛连拍几张照片，或者从热闹街口的视频里随手截几帧画面，扔给 AI——**一眨眼的工夫，它就能把这几张平平无奇的平面照片，“捏”成一个可以 360 度自由旋转的 3D 立体世界，连小狗跑动的轨迹、路人和镜头隔了多远都算得分毫不差。**\n\n放在以前，这几乎是一件让电脑“算到风扇狂转”的苦差事。\n\n过去几十年，想靠几张普通照片还原立体空间，传统软件用的是特别“死心眼”的笨办法：在几十张照片的成千上万个角落里，挨个去比对哪个是同一个桌角、哪块是同一块地砖，然后列出一大堆几何方程反复微调对齐（专业圈子里管这叫 **SfM，运动恢复结构**，最经典的老牌软件叫 `COLMAP`）。\n\n这套老办法虽然准，但有两个让人抓狂的毛病：\n1. **慢得像蜗牛**：拍几十张照片扔进去，动辄要解上几分钟甚至几十分钟的方程；\n2. **看见动的东西就“晕”**：它默认整个世界都是静止不动的石膏像。一旦画面里有行人走过、汽车开过，方程当场被带偏，算出来的空间位置能歪到十万八千里。\n\n那能不能别解方程了，让 AI 像人眼一样，“扫一眼照片”就凭直觉脑补出整个三维空间？\n\n去年，牛津大学和 Meta 团队造出了第一代“看一眼就出 3D”的模型（`VGGT`，一举拿下了当年顶会的最佳论文），把这种**不用反复解方程、照片过一遍神经网络就直接吐出三维结果**的新路子（行话叫 **前馈式三维重建，Feed-forward 3D Reconstruction**）彻底跑通了。\n\n而就在最新放出的重磅升级版 **VGGT-Ω** 里，原班人马（甚至拉上了 `COLMAP` 的原作者）干了一件更疯狂的事：他们一口气把模型扩到了 **100 亿参数（10B）**，喂进了**上千万段日常视频**，把速度拉到了传统动态方法的 **50 倍**——第一次在三维立体视觉里，试出了像 ChatGPT 那样的**“大力出奇迹”时刻（专业叫 Scaling Law，规模定律，说白了就是：只要脑容量给够、好教材喂够，AI 的立体空间感就会顺着直线一路狂飙）**！\n\n**他们的结论只有一句话：这套路子不仅管用，而且三维视觉的天花板，还远没有喂饱。**\n\n![图1：模型规模与数据规模带来的性能提升曲线](./images/fig1_scaling_law.png)\n\n> 💡 **一眼看懂上面这张核心证据图（原论文图 1）：**\n> 纵轴 `Point Error ↓` 是三维点云误差，**越往下代表算出来的 3D 世界越准**。\n> - 看上图 **(a)**：把模型体积从 5 亿（0.5B）一路涨到 100 亿参数（10B），误差从 `0.107` 一路滑到 `0.046`；\n> - 看下图 **(b)**：把训练视频从两千段扩到两百万段（`10⁶` 量级），误差更是从 `0.275` 断崖式暴跌到 `0.073`！整条线干净得像尺子画出来的一样，甚至完全没有见顶走平的迹象。\n\n今天这篇文章，我们就把晦涩的公式外衣剥掉，聊聊牛津和 Meta 到底是怎么把这头百亿参数的 3D 巨兽训出来的，以及论文字里行间藏着哪些**一般人根本不会告诉你的工程真相**。\n\n---\n\n## 一、想堆到 100 亿参数？先拿手术刀砍掉 70% 的显存\n\n很多人以为大厂做大模型就是无脑堆显卡。其实不是——如果直接拿去年第一代 `VGGT` 的老架构硬扩到 100 亿参数，哪怕给 Meta 128 张顶配的 96GB H100 显卡，显存也会当场爆掉。\n\n为什么老架构这么吃显存？作者拿着放大镜排查出了三个“吞金兽”，并挨个动了手术：\n\n### 第一刀：取消 25% 的“全员像素大会”，改派 16 个代表开小会\n\n当你给模型喂进 20 张不同角度的照片时，模型怎么知道第 1 张图里的桌角，就是第 15 张图里的同一个桌角？\n\n以前的办法叫 **Global Attention（全局自注意力，说白了就是“让所有照片里的成千上万个像素块拉进同一个大群，两两互相私聊核对一遍”）**。照片一多，群里人数翻倍，两两私聊的次数就会按**平方级**爆炸。\n\n但作者把老模型第 13 层的“群聊记录”调出来一看，乐了：\n\n![图3：原版 VGGT 全局注意力的稀疏性可视化](./images/fig3_sparse_attention.png)\n\n**看图说话**：中间那张深蓝色大图 `(b)` 就是像素之间的聊天热度，除了斜对角线和零星几个亮点，**99% 的地方全是深蓝色的“零交流”**！右边柱状图 `(c)` 更直观，绝大多数注意力数值都挤在 `0.00` 附近。也就是说，让所有像素每层都开全员大会，纯属算力浪费。\n\n于是作者设计了 **Scene-Token Attention（场景代表注意力）**：\n- 给每张照片只配 **1 个“相机代表”（Camera Token）**和 **16 个“场景代表”（Scene Tokens）**；\n- 把网络里 **25% 的“全员像素大会”直接取消**，改成**只让每张图的 16 个场景代表凑一桌开小会**，互通完全局三维信息后，再回到各自的照片内部传达精神（**Frame Attention，帧内注意力**）。\n\n为什么不多换一点？作者老老实实试过了：如果 100% 全换成代表开小会，主干计算量虽然能暴降到原来的 **6%**，但三维精度会明显跳水；而**只换掉 25%，精度几乎零损失（误差仅从 0.071 微变到 0.073），白捡一大截算力**。\n\n### 第二刀：拆掉高清卷积头，换成“拼马赛克瓷砖”\n\n老模型在最后输出高清深度图时，用的是经典的 **DPT 解码头（一种带多层高分辨率卷积的解码网络）**。这玩意儿有个极坑的特性：参数量看着不大，但在训练时为了反向传播求导，必须在显卡里存下好几张超高清的中间特征图（专业叫**激活值显存**）。这块的显存连常用的分布式切分技术都省不掉。\n\n作者干脆把高于原图 `1/4` 分辨率的卷积层全拆了，换成了 **单层 MLP + Pixel Shuffle（全连接层 + 像素重排，你可以理解成：不在高清大图上硬涂抹，而是先在 `1/4` 缩略图上给每个格子一口气算出 16 个数字，然后像拼瓷砖一样直接把这 16 个数字摊开成 `4×4` 的高清像素格）**。这一招几乎不占额外显存，效果还一点没掉。\n\n### 第三刀：“裁撤多余部门，但保留四门期末考试”\n\n第一代 `VGGT` 发现一个规律：同时让模型预测深度图、三维点云图、还有跨图追踪特征（这叫**多任务学习**），模型会学得更聪明。但代价是模型屁股后面得挂三个庞大的密集输出头，显存根本扛不住。\n\n`VGGT-Ω` 想出了一个极妙的偷懒办法——**推理干活时只保留“深度图”这 1 个密集输出头 + 1 个一步到位的轻量相机头；但平时训练改卷子（算损失函数 Loss）时，照样考它四门功课！**\n\n![图2：VGGT-Ω 整体架构图](./images/fig2_architecture.png)\n\n看上面这张架构图（原论文图 2）右下角的两个虚线框，写着 **`Training only`（仅在训练时计算）**：\n- 没有单独的“三维点云头”怎么办？直接拿刚预测出来的**深度图 + 相机位置**，套用高中立体几何公式现场反推成三维点，去跟标准答案对账（**Point Loss，反投影点云损失**——只要相机歪一点或深度错一点，拼出来的立体点就会错位，逼着相机和深度严丝合缝）；\n- 没有“特征追踪头”怎么办？直接抽主干网络最后一层输出的图像块特征，拍到同一个真实三维点的拉近、不是同一个点的推远（**Matching Loss，特征匹配损失**）。\n\n**三刀砍完，奇迹发生了：精度几乎没变，训练显存直接降到了老版的 30% 左右！** 百亿参数扩张的显存墙，就这么被砸穿了。\n\n---\n\n## 二、为什么别人看见动车就晕，它却能还原“动态 4D 世界”？\n\n砸穿显存墙后，下一个问题来了：去哪找喂饱 100 亿参数的三维数据？\n\n实验室里用激光雷达扫出来的静态房间数据就那么点，真正的海量富矿是**网上的日常视频**。但日常视频里，街上的车在跑、球场上的人在跳——也就是**动态场景（专业上把“三维空间 + 时间变化”叫 4D 重建）**。\n\n前两年很火的一派模型（比如 `DUSt3R` 家族），思路是让神经网络直接猜**“每张照片里的每个像素，放在同一个固定世界坐标系里的 `(X, Y, Z)` 位置”**，然后再反推相机在哪。这套逻辑在静态房间里神准，但一遇到开动的汽车就抓瞎了——第 1 秒车在路口东边，第 3 秒车开到了西边，它在世界坐标系里根本没有固定位置！除非你先专门把动的车抠掉，否则算出来的相机肯定被带沟里去。\n\n而 `VGGT-Ω` 的输出设计天生就避开了这个坑。它把任务彻底拆成了两件独立的事：\n1. **相机头**只管看静止的大楼、地面和树木，稳稳算出**“这一瞬间相机自己在哪”**；\n2. **深度头**不管物体动不动，只管算出**“快门按下的这一瞬间，画面里每个像素离当前镜头有多远”**。\n\n这两样东西一结合，静止的街道拼成了稳固的 3D 背景，而每一帧都在跑的网球运动员和车流，自然就在这个背景里连成了流畅的 **4D 动态轨迹**——推理时根本不需要先去分割谁在动、谁没动！\n\n![图4：VGGT-Ω 在静态、动态与极端场景下的真实重建效果](./images/fig4_qualitative_results.png)\n\n> 📌 **看上面这张实测重建图（原论文图 4）：**\n> 左上是 64 帧还原的环岛动态车流（`Traffic flow`），右上仅用 4 帧就把打网球小哥的连续挥拍跑动轨迹（`Tennis`）放进了同一个三维球场里；下面甚至连海岸线航拍和光线诡异的**水下珊瑚礁（右下 32 帧）**都能直接抠出完整的立体结构。\n\n---\n\n## 三、4000 万段视频狠心扔掉 98%：大厂洗数据的“洁癖”有多可怕？\n\n既然要喂海量互联网风格视频，怎么给这些没测过激光雷达的普通视频标上“三维标准答案”（行业里叫 **Pseudo Ground Truth，伪真值标签**）？\n\n之前不少团队图省事，直接用现成的动态重建工具（比如 `MegaSaM`）批量跑一遍视频当教材。但牛津和 Meta 团队实测后发现：**这种粗制滥造的伪标签大部分都不够准，喂多了反而把大模型喂傻了。**\n\n于是他们搞了一条堪称“变态级洁癖”的**六道筛子流水线**，拿内部 **4000 万段网感视频**开刀：\n1. **第一筛（视觉大模型 VLM 初筛，直接砍掉 90%！）**：先让多模态大模型审片——切过镜头的、运动模糊的、满屏大水印的，砍掉 50%；相机站桩没怎么挪窝（缺少立体视差）或者白墙太多算不准的，再砍掉 40%！**第一关只放行最干净的 10%。**\n2. **第二筛（框出活动物体屏蔽掉）**：用开放目标检测模型 `Grounding DINO` 把画面里所有可能动的物体（人、车、动物等）全框出来贴上封条——接下来的相机解算绝不采信它们身上的点。\n3. **第三筛（四大匹配算法联手找点）**：在剩下的干净静态背景上，同时派出 4 套新老特征匹配算法联合找跨帧对应点。\n4. **第四筛（经典老大哥 `COLMAP` 严苛验算）**：跑完整的几何平差。只要一个视频里有超过 `0.5%` 的帧没对齐（要求注册率 `≥ 99.5%`！），或者算出来的镜头视野畸变稍微有点邪门，整段视频直接进垃圾桶。\n5. **第五筛（多视角交叉对账）**：把第 1 帧算出的深度投到第 5 帧去比对，不一致的像素全标为无效；有效深度像素不到 `5%` 的视频，再扔！\n6. **第六筛（人工亲手标 1000 段训出“AI 质检员”）**：团队专门人工检验标注了 500 段静态 + 500 段动态结果，训练了一套由 `XGBoost + 随机森林 + CatBoost` 组成的质检分类器，根据相机轨迹平顺度、朝向一致性做最后一道生死裁决。\n\n**4000 万段视频进厂，最后活着出来的只有 80 万段（60 万静态 + 20 万动态），淘汰率高达 98%！** 再加上严格清洗过的公开与合成数据集（作者甚至把前代常用的 `Kubric` 和 `PointOdyssey` 数据集都踢了，因为嫌弃它们背景几何是假贴图），最终攒出了 **400 万段高纯度 3D 序列——足足是上一代 VGGT 的 15 倍以上。**\n\n那剩下没拿到三维标签的几千万段视频就白扔了吗？也没有！\n\n作者借鉴了视觉自监督名作 `DINO` 的思路，搞了个**“三明治自监督训练法”**：\n- 先用 400 万段精品有标签数据老老实实训 **16 万步**打好底子；\n- 接着复制出一个“老师模型”和一个“学生模型”，喂进 **1800 万段无标签视频**训 **5 万步**：故意把给学生看的画面调色、涂糊、旋转 90 度、挖掉几块，**甚至把视频帧的先后顺序彻底打乱（强行更换三维参考原点）**，逼着学生在百般刁难下算出的特征、相机和深度，必须跟画面干净的老师模型对齐（期间锁死输出头防止作弊坍塌）；\n- 最后再用精品有标签数据**回炉微调 3 万步**，把跑偏的一丁点尺度刻度重新拧紧！\n\n---\n\n## 四、战绩有多猛？不仅刷爆 3D 榜单，还顺手带飞了机器人\n\n这套组合拳打下来，成绩单非常夸张。作者在 3 个静态基准（`7 Scenes`、`NRGBD`、`ETH3D`）和 3 个高难度动态基准（`DyCheck`、`Sintel`、`TUM-Dynamic`）上拉出了所有强敌同台比武：\n\n![表1：静态与动态基准上的相机位姿估计对比](./images/tab1_camera_pose.png)\n\n![表2：静态与动态基准上的深度估计精度对比](./images/tab2_depth_estimation.png)\n\n**怎么读这两张成绩表？只看最关键的两处：**\n1. 看表 1 右侧高难动态动画电影基准 **`Sintel` 的 `AUC@3°`**（代表相机角度误差小于 3 度的严格准确率，越高越好）：\n   - 之前所有一步到位的前馈模型（`VGGT`、`PI3`、`Depth Anything 3 / DA3`）都在 **14~16 分**徘徊，打不过慢吞吞做后期优化的动态霸主 `MegaSaM`（**22.5 分**）；\n   - 而 `VGGT-Ω` 的 10B 版本直接飙到了 **40.0 分**——**相对暴涨 77%，而且推理速度比 `MegaSaM` 快了整整 50 倍！**（哪怕只看 10 亿参数的 `Ours-1B` 轻量版，也拿到了 **35.3 分**，同样实现了降维打击）。\n2. 看表 2 的深度预测准确率 **`δ₁.₂₅`**（预测距离在真实距离 1.25 倍误差以内的合格像素比例，越高越好）：在 `Sintel` 上从 `MegaSaM` 的 **74.1%**、`DA3` 的 **86.1%** 一举推高到了 **93.5%**，静态数据集 `NRGBD` 和 `ETH3D` 更是刷到了 **99.7% / 99.8%** 的近乎满分。\n\n### 更让人兴奋的彩蛋：白送具身智能机器人一个“3D 空间外挂”\n\n现在最火的机器人路线叫 **VLA（视觉—语言—动作大模型，就是让机器人看摄像头画面、听人类指令直接控制机械臂干活）**。但现有的机器人大模型大多用的是纯 2D 视觉编码器，经常因为“缺乏立体空间纵深感”抓空或者撞到桌子。\n\n作者做了一个极简单的实验：把 `VGGT-Ω` 彻底冻结（完全不改参数），只把每帧提取出来的那 **16 个“场景代表”（Scene Tokens）** 顺手塞给开源机器人强基线 `OpenVLA-OFT` 当额外输入：\n\n![表3：在 LIBERO 机器人操作基准上的成功率提升](./images/tab3_libero_vla.png)\n\n在著名的 `LIBERO` 机器人操作测试上，原本就已经高达 **97.1%** 的平均成功率，直接被推到了 **98.5%**（几乎消灭了一半的剩余失败案例！），其中最难的长程多步操作（`Long SR`）从 **94.5% 涨到了 96.7%**。这证明那区区 16 个浓缩数字里，真的装满了高质量的三维空间几何常识。\n\n---\n\n## 五、内行看门道：论文没在摘要里明说的 3 个“隐藏真相”\n\n如果只看到上面这些，那还只是看个热闹。把整篇论文的消融实验和附录细节抠透，你会发现三个特别有意思的真相：\n\n> 🔍 **真相一：它那 3 项精妙的架构改造，本身其实“一分钱精度都没涨”！**\n> 翻到论文第 8 页的消融实验就会发现：把 25% 全局注意力换成场景代表，三维点误差其实从 `0.071` 微退到了 `0.073`；把多个密集输出头砍成单个头加多任务损失，误差也比满配多头（`0.070`）微亏了一丁点。**那为什么还要改？** 因为不砍这三刀，显存根本装不下！**架构瘦身的真正功劳不是“花哨提分”，而是替“15 倍数据 + 100 亿参数”砸开了大门**——在绝对的规模红利（误差从 `0.275` 砸到 `0.046`）面前，那 `0.002` 的架构妥协完全不值一提。\n\n**真相二：那 20 万段洗出来的真实动态视频，其实并没有标出“运动物体本身”的真值深度！**\n仔细看洗数据流水线的第二步：作者用检测框把真实视频里走动的人和车**全都屏蔽剔除了**，后面跑的 `COLMAP` 其实只标出了静态街道背景的深度和相机轨迹。那模型是怎么把打网球的人和跑动的车算得这么准的？秘诀在于**“真假混喂”**：真实视频教模型“有动态干扰时怎么稳住相机和背景”，而大批高逼真**合成动态数据集**（比如带完美真值深度的虚拟人体和自动驾驶仿真数据）教模型“运动的人和车长什么立体形状”，两相融合才炼出了真本事。\n\n**真相三：超长连续视频依然是它的软肋，而这恰恰是留给普通研究者的机会。**\n为了保精度，`VGGT-Ω` 只敢替掉 25% 的全局注意力，**剩下 75% 的层依然要让所有输入帧的所有像素互相算注意力**（训练时每次最多只喂 24 帧）。如果你真拿自动驾驶汽车连续开 10 分钟的几千帧视频直接往里塞，那 75% 的全局注意力照样会撑爆显存。\n\n---\n\n## 六、写在最后：我们普通团队能从中学到什么？\n\n读完 `VGGT-Ω`，最直观的感受是三维视觉领域的“重工业化”——**128 张 96GB H100 显卡 + 4000 万段视频清洗库**，意味着普通高校和中小团队已经完全没必要去跟巨头硬拼“从头预训练一个三维基座大模型”了。\n\n但它也同时打开了两扇极有价值的大门：\n1. **数据质量永远大于数据数量**：宁可把 4000 万段视频狠心扔掉 98% 只留 80 万精品，甚至主动踢掉背景造假的老牌开源数据集，也绝不往大模型里喂脏几何——这套“用 VLM 初筛 + 几何交叉验算 + 小样本训质检裁判”的洗数据方法论，在任何垂类领域都完全可以照搬。\n2. **站在巨人的肩膀上“白嫖” 3D 先验**：一旦它的轻量版权重（论文提供了 `200M / 500M / 1B` 规格）开放，无论你是做机器人抓取、无人机导航还是自动驾驶端到端规划，完全不需要自己去训三维重建——**直接冻结它，抽每帧那 16 个浓缩的 `Scene Tokens` 给你的下游策略当“立体眼镜”**，用极小的算力代价就能吃到百亿级三维基座模型的空间红利。\n\n三维视觉的“大力出奇迹”时代才刚刚拉开序幕，好戏还在后头。\n\n---\n\n## 参考资料与原文指路（References）\n\n如果你想进一步查看论文里的完整数学推导与实验细节，可以通过以下官方渠道获取原文：\n\n- **论文标题**：*VGGT-Ω*\n- **作者团队**：Jianyuan Wang, Minghao Chen, Shangzhan Zhang, Nikita Karaev, Johannes Schönberger, Patrick Labatut, Piotr Bojanowski, David Novotny, Andrea Vedaldi, Christian Rupprecht（牛津大学 Visual Geometry Group & Meta AI）\n- **发表出处**：IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), pp. 21486–21499\n- **arXiv 论文主页**：[https://arxiv.org/abs/2605.15195](https://arxiv.org/abs/2605.15195)\n- **CVPR 官方公开版全文（含 PDF 与补充材料）**：[https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGT-ohm_CVPR_2026_paper.html](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGT-ohm_CVPR_2026_paper.html)\n\n> **💡 温馨提示**：点击文末左下角 **「阅读原文」** 即可一键直达原论文页面。\n",
+      "images": [
+        "media/articles/2026-12-09_2605_15195/images/fig1_scaling_law.png",
+        "media/articles/2026-12-09_2605_15195/images/fig2_architecture.png",
+        "media/articles/2026-12-09_2605_15195/images/fig3_sparse_attention.png",
+        "media/articles/2026-12-09_2605_15195/images/fig4_qualitative_results.png",
+        "media/articles/2026-12-09_2605_15195/images/tab1_camera_pose.png",
+        "media/articles/2026-12-09_2605_15195/images/tab2_depth_estimation.png",
+        "media/articles/2026-12-09_2605_15195/images/tab3_libero_vla.png"
+      ],
+      "covers": [
+        {
+          "label": "暗黑科技风封面 (2.35:1)",
+          "filename": "公众号封面_A_暗黑科技风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2605_15195/covers/cover_1.png"
+        },
+        {
+          "label": "清爽兰青风封面 (2.35:1)",
+          "filename": "公众号封面_B_兰青杂志风_2.35x1.png",
+          "url": "media/articles/2026-12-09_2605_15195/covers/cover_2.png"
+        }
+      ],
+      "word_count": 8261
+    }
+  ],
+  "avatars": [
+    {
+      "label": "公众号头像 A 深蓝对话风",
+      "filename": "公众号头像_A_深蓝对话风.jpg",
+      "url": "media/avatars/avatar_1.jpg"
+    },
+    {
+      "label": "公众号头像 B 暖白剥壳风",
+      "filename": "公众号头像_B_暖白剥壳风.jpg",
+      "url": "media/avatars/avatar_2.jpg"
+    }
+  ],
+  "welcome_templates": [
+    {
+      "title": "版本 1：亲切干练 + 征集选题版（推荐）",
+      "text": "你好，欢迎来到这里！\n\n每天晚上，我都会定时挑一篇前沿硬核论文（AI、机器人、3D 视觉与计算机前沿），剥掉故弄玄虚的术语黑话和公式外壳，用人话帮你把真正的核心巧思与工程真相讲透。\n\n💡 两个小建议：\n1. 顺手点一下右上角「...」设为【星标】，不然微信现在的推送机制很容易让你漏掉更新；\n2. 如果你手头正好有哪篇啃不动、看不明白的论文，直接把标题或链接私信发给我——说不定明晚就替你把它拆了。"
+    },
+    {
+      "title": "版本 2：极简克制专栏风",
+      "text": "感谢关注！这里只做一件事：每天晚上定时拆解一篇值得读的前沿论文，拒绝机翻摘要，把晦涩技术讲成通透人话。\n\n⭐ 建议顺手点右上角设为「星标」，避免错过每晚的定时更新。\n📩 想看哪篇论文或哪个方向的拆解？直接在对话框留言告诉我就好。"
+    }
+  ]
+}
