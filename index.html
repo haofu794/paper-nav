@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>论文导航 · 计算机热门论文与公众号一键发稿台</title>
+  <meta name="description" content="每日聚合全计算机领域热门论文，一键云端精读、300DPI裁剪图表、生成2.35:1封面并内置多主题公众号排版复制。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <span class="logo">论</span>
+        <span class="brand-name">论文导航</span>
+      </a>
+      <nav id="tabs" aria-label="主导航">
+        <button data-tab="radar" class="active">今日选题雷达 <span id="paper-count" class="count"></span></button>
+        <button data-tab="studio">排版与发稿台 <span id="article-count" class="count"></span></button>
+        <button data-tab="assets">账号素材与文风</button>
+      </nav>
+      <div class="topbar-right">
+        <span id="run-status" class="run-badge hidden"></span>
+        <span id="meta" class="meta">加载中…</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="hero-bar">
+    <div class="hero-inner">
+      <div class="hero-grid">
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="搜索论文标题、大白话看点、领域标签或 arXiv 编号…">
+        </div>
+        <div class="custom-gen">
+          <input id="custom-arxiv" type="text" placeholder="贴入 arXiv 链接/编号（如 2605.15195）点播…">
+          <button id="btn-custom-gen" class="btn-primary">🚀 点播写稿</button>
+          <input id="pdf-upload-input" type="file" accept="application/pdf,.pdf" class="hidden">
+          <button id="btn-upload-pdf" class="btn-outline" title="直接上传电脑或平板里的 PDF 论文原文自动精读写稿">📄 上传本地 PDF 原文</button>
+        </div>
+      </div>
+      <div id="tag-chips" class="chips" aria-label="计算机子领域"></div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <details id="token-panel" class="panel" open>
+        <summary>
+          <span class="panel-title">云端写稿联动</span>
+          <span id="token-state" class="panel-sub">未连接</span>
+        </summary>
+        <div class="panel-body">
+          <p class="hint">仅存本机浏览器 <code>localStorage</code>，外人打开网页无法触发你的算力。填一次 GitHub Token 后即可在网页一键点选写稿。</p>
+          <label class="field-label" for="gh-token">GitHub Token</label>
+          <input id="gh-token" type="password" placeholder="ghp_... 或 github_pat_...">
+          <div class="btn-row">
+            <button id="btn-save-token" class="btn-primary btn-sm">保存连接</button>
+            <button id="btn-refresh-daily" class="btn-ghost btn-sm" title="立即重新抓取今日 Top 5 热门论文">🔄 刷新今日选题</button>
+          </div>
+          <div id="action-log" class="action-log"></div>
+        </div>
+      </details>
+
+      <!-- Tab 1 Sidebar: Radar Filters -->
+      <div id="sidebar-radar" class="panel">
+        <div class="panel-title">选题筛选</div>
+        <label class="field-label" for="sort-select">排序方式</label>
+        <select id="sort-select">
+          <option value="top">主编精选优先 + 社区热度</option>
+          <option value="upvotes">社区点赞从高到低</option>
+          <option value="id">arXiv 发布从新到旧</option>
+        </select>
+        <label class="toggle"><input id="only-top" type="checkbox"><span>只看今日主编精选 Top 5</span></label>
+        <label class="toggle"><input id="hide-published" type="checkbox" checked><span>隐藏已发过稿的论文</span></label>
+      </div>
+
+      <!-- Tab 2 Sidebar: Article Switcher & Built-in mdnice Controls -->
+      <div id="sidebar-studio" class="panel hidden">
+        <div class="panel-title">已生成成稿库</div>
+        <div id="article-list" class="article-nav-list"></div>
+
+        <hr class="sep">
+        <div class="panel-title">内置墨滴排版主题</div>
+        <div id="theme-picker" class="theme-grid">
+          <button data-theme="lanqing" class="theme-btn active"><span class="dot" style="background:#0f766e"></span>兰青</button>
+          <button data-theme="cuiwei" class="theme-btn"><span class="dot" style="background:#00a870"></span>翠微绿</button>
+          <button data-theme="geekblue" class="theme-btn"><span class="dot" style="background:#1d4ed8"></span>极客蓝</button>
+          <button data-theme="inkblack" class="theme-btn"><span class="dot" style="background:#18181b"></span>简约墨黑</button>
+        </div>
+        <label class="toggle" style="margin-top:12px;">
+          <input id="toggle-editor" type="checkbox">
+          <span>展开左侧 Markdown 在线改稿栏</span>
+        </label>
+        <button id="btn-reset-md" class="btn-ghost btn-sm" style="width:100%; margin-top:8px;">↺ 恢复本文初始文稿</button>
+      </div>
+
+      <!-- Tab 3 Sidebar: Brand quick links -->
+      <div id="sidebar-assets" class="panel hidden">
+        <div class="panel-title">快捷跳转</div>
+        <div class="quick-links">
+          <a href="https://mp.weixin.qq.com/" target="_blank" rel="noopener" class="quick-link">📲 打开微信公众号后台 ↗</a>
+          <a id="link-gh-actions" href="#" target="_blank" rel="noopener" class="quick-link">⚙️ 查看 GitHub Actions 运行记录 ↗</a>
+          <a id="link-gh-repo" href="#" target="_blank" rel="noopener" class="quick-link">📦 打开 GitHub 仓库主页 ↗</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <!-- TAB 1: 今日选题雷达 -->
+      <section id="view-radar">
+        <div id="radar-header" class="section-bar"></div>
+        <div id="paper-cards" class="cards"></div>
+      </section>
+
+      <!-- TAB 2: 排版与发稿台（内置墨滴替代，免传图直接复制公众号） -->
+      <section id="view-studio" class="hidden">
+        <div id="studio-empty" class="empty-box hidden">还没有生成好的文章，去「今日选题雷达」点任意一篇的「✨ 一键生成公众号图文」试试吧！</div>
+        <div id="studio-workspace">
+          <!-- 一键复制三件套 + 2.35:1 双封面下载 -->
+          <div class="publish-card">
+            <div class="publish-card-head">
+              <div>
+                <h2 class="pub-heading">🚀 一站式发公众号工作台（无需再进墨滴上传图片）</h2>
+                <p class="pub-sub">本页配图已由站点 HTTPS 托管，点击下方绿色按钮复制后，去公众号后台直接 <code>Cmd + V</code> 粘贴，排版与高清图表会自动完整转存！</p>
+              </div>
+              <div class="pub-actions">
+                <button id="btn-copy-rich" class="btn-primary btn-lg">📋 一键复制排版正文（直接贴公众号）</button>
+                <a href="https://mp.weixin.qq.com/" target="_blank" rel="noopener" class="btn-outline btn-lg">📲 去公众号后台扫码发表 ↗</a>
+              </div>
+            </div>
+
+            <div class="meta-fields">
+              <div class="meta-row">
+                <span class="meta-label">公众号标题</span>
+                <input id="studio-title-input" class="meta-input" type="text">
+                <button class="btn-ghost btn-sm" data-copy-input="studio-title-input">复制标题</button>
+              </div>
+              <div id="alt-titles-bar" class="alt-titles-bar hidden"></div>
+              <div class="meta-row">
+                <span class="meta-label">36字摘要</span>
+                <input id="studio-digest-input" class="meta-input" type="text">
+                <button class="btn-ghost btn-sm" data-copy-input="studio-digest-input">复制摘要</button>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">原文链接</span>
+                <input id="studio-url-input" class="meta-input" type="text">
+                <button class="btn-ghost btn-sm" data-copy-input="studio-url-input">复制链接</button>
+              </div>
+            </div>
+
+            <div id="covers-strip" class="covers-strip"></div>
+          </div>
+
+          <!-- 左改稿 + 右微信真机预览 -->
+          <div id="editor-preview-grid" class="preview-only">
+            <div id="md-editor-pane" class="editor-pane hidden">
+              <div class="pane-head">
+                <span>📝 在线微调 Markdown（实时同步右侧排版）</span>
+                <button id="btn-copy-md" class="btn-ghost btn-sm">复制 Markdown</button>
+              </div>
+              <textarea id="md-textarea" spellcheck="false"></textarea>
+            </div>
+
+            <div class="phone-pane">
+              <div class="pane-head">
+                <span>📱 微信公众号手机端真实排版预览</span>
+                <span id="studio-word-count" class="muted-sm"></span>
+              </div>
+              <div class="wechat-canvas-wrap">
+                <section id="wechat-render-root"></section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: 公众号头像、自动回复与文风规范在线编辑 -->
+      <section id="view-assets" class="hidden">
+        <div class="asset-block">
+          <h2 class="block-title">🎨 公众号定制高清头像（圆形安全裁切适配）</h2>
+          <div id="avatars-grid" class="avatars-grid"></div>
+        </div>
+
+        <div class="asset-block">
+          <h2 class="block-title">💬 新关注「被关注自动回复」文案模板</h2>
+          <div id="welcome-grid" class="welcome-grid"></div>
+        </div>
+
+        <div class="asset-block">
+          <div class="block-head-flex">
+            <div>
+              <h2 class="block-title" style="margin-bottom:4px;">✍️ OpenAI 去 AI 味写作规范（<code>prompts/writing_style.md</code>）</h2>
+              <p class="hint" style="margin:0;">可直接在下方修改禁用词或文风偏好，点击右上角保存即可直接同步回你的 GitHub 仓库生效。</p>
+            </div>
+            <button id="btn-save-prompt" class="btn-primary">💾 保存写作规范到 GitHub</button>
+          </div>
+          <textarea id="prompt-textarea" class="prompt-editor" spellcheck="false"></textarea>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Marked.js 轻量 Markdown 解析（带本地降级解析兜底） -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
